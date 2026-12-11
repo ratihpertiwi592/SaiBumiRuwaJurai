@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sai Bumi Ruwa Jurai — Eksplorasi Pesona, Adat & Pusaka Tanah Lampung</title>
+  <meta name="description" content="Portal eksplorasi autentik Lampung: dari bahari Kiluan & Pahawang, alam Way Kambas, tradisi Siger Saibatin & Pepadun, kain Tapis, kuliner Seruit, hingga sejarah Sekala Brak.">
+  
+  <!-- Google Fonts: Playfair Display, Cinzel & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cinzel:wght@700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Ambient Glow & Decorative Motifs -->
+<div class="ambient-glow glow-top"></div>
+<div class="ambient-glow glow-middle"></div>
+
+<header class="main-header" id="site-header">
+  <div class="header-container">
+
+    <!-- Logo dan nama, satu kali saja -->
+    <a href="#beranda" class="brand-logo" aria-label="Beranda Sai Bumi Ruwa Jurai">
+      <img src="images/logo.jpeg" class="brand-logo-img" alt="Logo Lampung">
+      <div class="brand-text">
+        <span class="brand-title">SAI BUMI RUWA JURAI</span>
+        <span class="brand-subtitle">Satu Bumi Dua Adat</span>
+      </div>
+    </a>
+
+    <!-- Menu dan tombol di bawah logo -->
+    <div class="header-bottom">
+      <nav class="nav-desktop" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+          <li><a href="#destinasi" class="nav-link">Destinasi</a></li>
+          <li><a href="#kuliner" class="nav-link">Kuliner</a></li>
+          <li><a href="#budaya" class="nav-link">Adat &amp; Budaya</a></li>
+          <li><a href="#warisan" class="nav-link">Pesona Lampung</a></li>
+          
+        </ul>
+      </nav>
+
+      <div class="header-cta-group">
+                <!-- Tombol Audio Musik Pengiring (On / Off MP3) -->
+        <button id="music-toggle-btn" class="icon-round-btn music-btn" title="Putar Musik Pengiring" aria-label="Toggle Musik Pengiring">
+          <svg class="music-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+        </button>
+
+        <!-- Elemen Pemutar Lagu MP3 -->
+        <audio id="bg-music" loop preload="none">
+          <source src="music/lampung.mp3" type="audio/mpeg">
+        </audio>
+
+        <a href="#destinasi" class="btn btn-primary-gold btn-sm pill-btn">
+          Mulai Jelajah
+        </a>
+
+        <button id="mobile-menu-btn" class="mobile-toggle-btn" aria-label="Buka Menu Navigasi">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu mobile -->
+  <div id="mobile-nav-drawer" class="mobile-nav-drawer">
+    <div class="drawer-header">
+      <span class="drawer-title">Jelajahi Lampung</span>
+      <button id="mobile-drawer-close" class="close-btn" aria-label="Tutup Menu">&times;</button>
+    </div>
+    <ul class="drawer-list">
+      <li><a href="#beranda" class="drawer-link">Beranda</a></li>
+      <li><a href="#destinasi" class="drawer-link">Destinasi Wisata Pilihan</a></li>
+      <li><a href="#kuliner" class="drawer-link">Wisata Kuliner Khas</a></li>
+      <li><a href="#budaya" class="drawer-link">Budaya Budaya</a></li>
+      <li><a href="#warisan" class="drawer-link">Warisan Lampung</a></li>
+      <li><a href="#itinerary" class="drawer-link">Trip Planner Interaktif</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <p class="drawer-motto">"Tabik Pun! Selamat datang di gerbang emas Swarnadwipa."</p>
+    </div>
+  </div>
+</header>
+  <!-- HERO SECTION (Desain Bersih & Megah Berlatar Menara Siger) -->
+  <section class="hero-section" id="beranda">
+    <div class="hero-bg-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-tagline">THE LAND OF SAI BUMI RUWA JURAI</span>
+        
+        <h1 class="hero-title">
+          Temukan Pesona <br>
+          <span class="hero-highlight">Lampung</span>
+        </h1>
+        
+        <p class="hero-description">
+          Dari destinasi wisata yang memukau, kuliner yang kaya rasa, hingga warisan budaya dan sejarah yang penuh cerita. Mari menjelajah Lampung dari sudut yang berbeda.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#destinasi" class="btn btn-primary-gold pill-btn">
+            Jelajahi Lampung
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#budaya" class="btn btn-outline-light pill-btn">Kenali Lampung</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator Khas Referensi -->
+    <a href="#filosofi" class="hero-scroll-hint" aria-label="Scroll ke bawah untuk menjelajah">
+      <span>SCROLL UNTUK MENJELAJAH</span>
+      <svg class="scroll-arrow-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M12 4v16m0 0l-6-6m6 6l6-6"/>
+      </svg>
+    </a>
+  </section>
+
+  
+<!-- SECTION 1: SAI BUMI RUWA JURAI -->
+<section class="section jurai-section" id="filosofi">
+  <div class="container">
+
+    <div class="section-header text-center">
+      <span class="sub-title">Warisan Budaya Masyarakat Lampung</span>
+
+      <h2 class="section-title">
+        Sai Bumi <span class="gold-text">Ruwa Jurai</span>
+      </h2>
+
+      <div class="tapis-separator">
+        <span class="motif-diamond"></span>
+        <span class="motif-line"></span>
+        <span class="motif-diamond"></span>
+      </div>
+
+      <p class="section-lead jurai-lead">
+        Satu Bumi Dua Adat. Lampung memiliki dua kelompok
+        masyarakat adat utama, yaitu Saibatin dan Pepadun. Keduanya
+        mempunyai tradisi, ciri khas, dan perjalanan budaya yang berbeda,
+        tetapi tetap menjadi bagian dari satu identitas Lampung.
+      </p>
+    </div>
+
+
+    <div class="jurai-grid">
+
+      <!-- SAIBATIN -->
+      <article class="jurai-card saibatin-card">
+
+        <div class="jurai-photo">
+          <img
+            src="images/Lampung Pesisir.jpeg"
+        
+          >
+          <span class="jurai-photo-label">Jurai Pertama</span>
+        </div>
+
+        <div class="jurai-content">
+          <span class="jurai-region">ADAT PESISIR</span>
+
+          <h3>Saibatin</h3>
+
+          <p class="jurai-tagline">
+            Menjaga kehormatan dan warisan adat pesisir.
+          </p>
+
+          <p class="jurai-description">
+            Masyarakat adat Saibatin dikenal sebagai masyarakat Lampung
+            yang banyak mendiami wilayah pesisir. Tradisi adatnya memiliki
+            tatanan kepemimpinan yang kuat dan diwariskan secara turun-temurun.
+            Kehidupan adat Saibatin lekat dengan nilai kehormatan,
+            kebersamaan, serta penghormatan terhadap pemimpin adat.
+          </p>
+
+          <div class="jurai-highlight">
+            
+            <div>
+
+              <strong>Ciri Khas Budaya</strong>
+              <p>
+                Identik dengan siger tujuh lekuk serta pakaian adat
+                yang didominasi warna merah dan hiasan keemasan.
+              </p>
+            </div>
+          </div>
+
+          <span class="jurai-closing">Warisan adat dari tanah pesisir Lampung.</span>
+        </div>
+      </article>
+
+      <!-- PEPADUN -->
+      <article class="jurai-card pepadun-card">
+
+        <div class="jurai-photo">
+          <img
+            src="images/lampung padun.jpeg"
+          >
+          <span class="jurai-photo-label">Jurai Kedua</span>
+        </div>
+
+        <div class="jurai-content">
+          <span class="jurai-region">ADAT PEDALAMAN</span>
+
+          <h3>Pepadun</h3>
+
+          <p class="jurai-tagline">
+            Menjunjung musyawarah dan kebersamaan dalam adat.
+          </p>
+
+          <p class="jurai-description">
+            Masyarakat adat Pepadun banyak mendiami wilayah pedalaman
+            Lampung. Kehidupan adatnya dikenal dengan tradisi musyawarah
+            dan upacara adat yang menjadi bagian penting dalam kehidupan
+            masyarakat. Salah satu tradisi yang dikenal adalah Begawi
+            Cakak Pepadun, yaitu upacara adat yang berkaitan dengan
+            pemberian gelar adat.
+          </p>
+
+          <div class="jurai-highlight">
+           
+
+            <div>
+              <strong>Ciri Khas Budaya</strong>
+              <p>
+                Dikenal dengan siger sembilan lekuk serta pakaian adat
+                yang banyak menggunakan warna putih dan ornamen emas.
+              </p>
+            </div>
+          </div>
+
+          <span class="jurai-closing">Warisan adat dari tanah pedalaman Lampung.</span>
+        </div>
+      </article>
+
+    </div>
+
+
+
+  </div>
+</section>
+
+
+  <!-- SECTION 2: DESTINASI WISATA PILIHAN -->
+  <section class="section destinasi-section" id="destinasi">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-title">Jelajah Keindahan Alam & Bahari</span>
+        <h2 class="section-title">Destinasi Wisata <span class="gold-text">Pilihan</span></h2>
+        <div class="tapis-separator">
+          <span class="motif-diamond"></span>
+          <span class="motif-line"></span>
+          <span class="motif-diamond"></span>
+        </div>
+        <p class="section-lead">
+          Pilih kategori yang ingin kamu telusuri: dari debur ombak pantai kelas dunia, laguna lumba-lumba liar, 
+          suaka gajah tertua di Asia, hingga kaldera geotermal yang menakjubkan.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs & Search Bar -->
+      <div class="filter-controls">
+        <div class="filter-tabs-wrapper" role="tablist">
+          <button class="filter-tab active" data-filter="all">Semua Destinasi</button>
+          <button class="filter-tab" data-filter="pantai">Pantai & Kepulauan</button>
+          <button class="filter-tab" data-filter="alam">Hutan & Suaka Alam</button>
+          <button class="filter-tab" data-filter="geowisata">Geowisata & Vulkanik</button>
+          <button class="filter-tab" data-filter="budaya-spot">Ikonik & Budaya</button>
+        </div>
+        <div class="search-input-wrapper">
+          <input type="text" id="destinasi-search" placeholder="Cari pantai, lumba-lumba, gajah, air terjun..." aria-label="Cari Destinasi">
+          <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Destination Cards Grid -->
+      <div class="destinasi-grid" id="destinasi-grid">
+
+        <!-- 1. Pahawang -->
+        <article class="destinasi-card" data-category="pantai" data-keywords="pahawang pesawaran snorkeling nemo pasir timbul laut">
+          <div class="card-thumb">
+            <img src="images/pahawang.jpg"
+                 alt="Pulau Pahawang Lampung" 
+                 loading="lazy">
+            <span class="badge-cat pantai">Pantai & Pulau</span>
+            <span class="badge-loc">Kabupaten Pesawaran</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ ~2 Jam dari Bandar Lampung</span>
+          
+            </div>
+            <h3 class="card-title">Pulau Pahawang & Pasir Timbul</h3>
+            <p class="card-excerpt">
+              Ikon surga bahari Lampung dengan gradasi air laut hijau toska dan biru dongker. 
+              Rumah bagi ikan badut (Nemo) di terumbu karang alami, Pulau Pahawang Besar, dan gugusan Pasir Timbul putih bersih.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Snorkeling</span>
+              <span class="tag">Pasir Putih</span>
+              <span class="tag">Penginapan Apung</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">Mulai Rp 150rb / org (Boat trip)</span>
+              <button class="btn-detail-modal" data-id="pahawang">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Teluk Kiluan -->
+        <article class="destinasi-card" data-category="pantai" data-keywords="kiluan tanggamus lumba-lumba dolphin laguna gayau dodo teluk">
+          <div class="card-thumb">
+            <img src="images/kiluan.jpeg"
+                 alt="Lumba-lumba liar di Teluk Kiluan Lampung" 
+                 loading="lazy">
+            <span class="badge-cat pantai">Pantai & Pulau</span>
+            <span class="badge-loc">Kabupaten Tanggamus</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ ~3.5 Jam dari Bdr. Lampung</span>
+            </div>
+            <h3 class="card-title">Teluk Kiluan & Habitat Lumba-Lumba</h3>
+            <p class="card-excerpt">
+              Pusat migrasi lumba-lumba hidung botol dan lumba-lumba paruh panjang liar terbesar di Samudra Hindia. 
+              Nikmati sensasi berlayar dengan jukung tradisional saat fajar dan berenang di kolam alami Laguna Gayau.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Dolphin Tour</span>
+              <span class="tag">Laguna Alami</span>
+              <span class="tag">Jukung Tradisional</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">Waktu terbaik: 06.00 Pagi</span>
+              <button class="btn-detail-modal" data-id="kiluan">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Gigi Hiu -->
+        <article class="destinasi-card" data-category="pantai" data-keywords="gigi hiu pegadungan batu layar kelumbayan sunset tebing karang">
+          <div class="card-thumb">
+            <img src="images/gigi hiu.jpeg" 
+                 alt="Pantai Gigi Hiu Pegadungan Lampung" 
+                 loading="lazy">
+            <span class="badge-cat pantai">Geowisata Pantai</span>
+            <span class="badge-loc">Kelumbayan, Tanggamus</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ ~4 Jam (Jalur Petualangan)</span>
+            </div>
+            <h3 class="card-title">Pantai Gigi Hiu (Batu Layar)</h3>
+            <p class="card-excerpt">
+              Monumen alam spektakuler berupa gugusan tebing karang runcing menjulang setinggi 1 hingga 10 meter yang memecah ombak ganas Samudra Hindia. 
+              Bagaikan lanskap negeri dongeng saat fajar dan senja keemasan.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Fotografi Landscape</span>
+              <span class="tag">Karang Purba</span>
+              <span class="tag">Offroad Adventure</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">HTM: ~Rp 20.000</span>
+              <button class="btn-detail-modal" data-id="gigi-hiu">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Taman Nasional Way Kambas -->
+        <article class="destinasi-card" data-category="alam" data-keywords="way kambas lampung timur gajah sumatera badak harimau konservasi hutan safari">
+          <div class="card-thumb">
+            <img src="images/waykambas.jpeg" 
+                 alt="Konservasi Gajah Sumatera Taman Nasional Way Kambas" 
+                 loading="lazy">
+            <span class="badge-cat alam">Hutan & Suaka Alam</span>
+            <span class="badge-loc">Lampung Timur</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ ~2.5 Jam dari Bdr. Lampung</span>
+            </div>
+            <h3 class="card-title">Taman Nasional Way Kambas (TNWK)</h3>
+            <p class="card-excerpt">
+              Pusat Pelatihan Gajah (Pusat Konservasi Gajah) tertua di Indonesia seluas 125.000 hektar. 
+              Habitat perlindungan satwa kunci dunia: Gajah Sumatera, Badak Sumatera bercula dua, Harimau Sumatera, dan Tapir.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Konservasi Gajah</span>
+              <span class="tag">Safari Hutan</span>
+              <span class="tag">Birdwatching</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">Pusat Konservasi Edukasi</span>
+              <button class="btn-detail-modal" data-id="way-kambas">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Krakatau & Selat Sunda -->
+        <article class="destinasi-card" data-category="geowisata" data-keywords="krakatau anak krakatau selat sunda vulkanik letusan 1883 gunung api lampung selatan kalianda">
+          <div class="card-thumb">
+            <img src="images/krakatau.jpeg" 
+                 alt="Gunung Anak Krakatau di Selat Sunda Lampung" 
+                 loading="lazy">
+            <span class="badge-cat geowisata">Geowisata & Vulkanik</span>
+            <span class="badge-loc">Perairan Selat Sunda</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ Berangkat via Dermaga Canti</span>
+          
+            </div>
+            <h3 class="card-title">Gunung Anak Krakatau & Pulau Sebesi</h3>
+            <p class="card-excerpt">
+              Saksi bisu letusan mahadasyat dunia tahun 1883. Nikmati ekspedisi kapal menyusuri kaldera bawah laut Selat Sunda, 
+              pantai pasir hitam vulkanik, serta keindahan terumbu karang Pulau Sebuku dan Pulau Rakata.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Gunung Api Aktif</span>
+              <span class="tag">Sejarah Geologi</span>
+              <span class="tag">Island Hopping</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">Open Trip 2D1N Tersedia</span>
+              <button class="btn-detail-modal" data-id="krakatau">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Danau Ranau & Gunung Seminung -->
+        <article class="destinasi-card" data-category="alam" data-keywords="danau ranau lumbok seminung lampung barat liwa air panas pemandian">
+          <div class="card-thumb">
+            <img src="images/danauranau.jpeg" 
+                 alt="Danau Ranau dengan latar Gunung Seminung" 
+                 loading="lazy">
+            <span class="badge-cat alam">Danau Dataran Tinggi</span>
+            <span class="badge-loc">Lumbok Seminung, Lampung Barat</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ ~5.5 Jam via Jalur Lintas Barat</span>
+              
+            </div>
+            <h3 class="card-title">Danau Ranau & Kaki Gunung Seminung</h3>
+            <p class="card-excerpt">
+              Danau tekto-vulkanik terbesar kedua di Sumatera dengan hawa sejuk pegunungan Bukit Barisan Selatan. 
+              Dikelilingi kebun kopi robusta, Pulau Marisa di tengah danau, dan pemandian air panas alami kaki Seminung.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Hawa Sejuk</span>
+              <span class="tag">Pemandian Air Panas</span>
+              <span class="tag">Ikan Mujair Bakar</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">Suasana Tenang & Damai</span>
+              <button class="btn-detail-modal" data-id="danau-ranau">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Lembah Suoh -->
+        <article class="destinasi-card" data-category="geowisata" data-keywords="lembah suoh kaldera kawah keramik pasir kuning danau asam lampung barat">
+          <div class="card-thumb">
+            <img src="images/lembah suoh.jpeg" 
+                 alt="Kawah Keramik Geotermal Lembah Suoh" 
+                 loading="lazy">
+            <span class="badge-cat geowisata">Geowisata & Vulkanik</span>
+            <span class="badge-loc">Suoh, Lampung Barat</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ Ekspedisi Alam Menantang</span>
+              
+            </div>
+            <h3 class="card-title">Lembah Suoh & Kawah Keramik Geotermal</h3>
+            <p class="card-excerpt">
+              Fenomena kaldera geotermal unik berkerak belerang mirip keramik putih alami. 
+              Memiliki 4 danau magis: Danau Asam, Danau Minyak, Danau Lebar, dan Danau Belibis dengan letupan lumpur panas alami.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Geotermal Unik</span>
+              <span class="tag">Danau Asam</span>
+              <span class="tag">Wisata Eksplorasi</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">Wajib Pemandu Lokal</span>
+              <button class="btn-detail-modal" data-id="suoh">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. Pantai Tanjung Setia Krui -->
+        <article class="destinasi-card" data-category="pantai" data-keywords="tanjung setia krui pesisir barat surfing ombak internasional ujung bocor">
+          <div class="card-thumb">
+            <img src="images/tanjung setia.jpeg" 
+                 alt="Peselancar di Pantai Tanjung Setia Krui Pesisir Barat" 
+                 loading="lazy">
+            <span class="badge-cat pantai">Pantai & Selancar</span>
+            <span class="badge-loc">Pesisir Barat (Krui)</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ Ombak Samudra Hindia</span>
+          
+            </div>
+            <h3 class="card-title">Pantai Tanjung Setia & Ombak Krui</h3>
+            <p class="card-excerpt">
+              Destinasi selancar kelas dunia (World Surf League Pro Krui) dengan gelombang kiri (left-hander) konsisten 6 hingga 7 meter. 
+              Pasir putih panjang dengan deretan pohon kelapa dan atmosfer bohemian santai.
+            </p>
+            <div class="card-tags">
+              <span class="tag">World Surf League</span>
+              <span class="tag">Ombak Kelas Dunia</span>
+              <span class="tag">Sunset Krui</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">Musim Terbaik: Mei - Oktober</span>
+              <button class="btn-detail-modal" data-id="tanjung-setia">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. Menara Siger & Minang Rua -->
+        <article class="destinasi-card" data-category="budaya-spot" data-keywords="menara siger bakauheni titik nol sumatera minang rua kalianda gua kelelawar">
+          <div class="card-thumb">
+            <img src="images/siger.jpeg" 
+                 alt="Menara Siger Bakauheni Titik Nol Sumatera" 
+                 loading="lazy">
+            <span class="badge-cat budaya-spot">Ikon Budaya</span>
+            <span class="badge-loc">Bakauheni, Lampung Selatan</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ Tepat di Pintu Gerbang Laut</span>
+             
+            </div>
+            <h3 class="card-title">Menara Siger & Titik Nol Sumatera</h3>
+            <p class="card-excerpt">
+              Monumen mahkota Siger raksasa warna kuning keemasan dan merah di atas bukit menghadap Selat Sunda. 
+              Simbol titik nol Jalan Raya Lintas Sumatera, berdekatan dengan pesona Pantai Minang Rua dan Goa Kelelawar.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Landmark Ikonik</span>
+              <span class="tag">Panorama Selat Sunda</span>
+              <span class="tag">Bakar Ikan Segar</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">HTM Terjangkau</span>
+              <button class="btn-detail-modal" data-id="menara-siger">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10. Air Terjun Curup Putri Malu -->
+        <article class="destinasi-card" data-category="alam" data-keywords="curup putri malu way kanan air terjun rimba banjit">
+          <div class="card-thumb">
+            <img src="images/curugputri.jpeg" 
+                 alt="Air Terjun Curup Putri Malu Way Kanan" 
+                 loading="lazy">
+            <span class="badge-cat alam">Air Terjun Rimba</span>
+            <span class="badge-loc">Banjit, Kabupaten Way Kanan</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="meta-time">⏱ Wisata Trekking Rimba</span>
+             
+            </div>
+            <h3 class="card-title">Curup Putri Malu & Curup Tujuh</h3>
+            <p class="card-excerpt">
+              Air terjun tersembunyi setinggi 80 meter yang airnya meliuk menyerupai siluet wanita yang tengah tersipu malu. 
+              Dikelilingi hutan basah asri Way Kanan, dengan kolam jernih segar berhawa sejuk.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Tinggi 80 Meter</span>
+              <span class="tag">Trekking Petualang</span>
+              <span class="tag">Kolam Alami</span>
+            </div>
+            <div class="card-footer">
+              <span class="price-hint">Surga Air Terjun Way Kanan</span>
+              <button class="btn-detail-modal" data-id="putri-malu">Detail Wisata &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+      
+
+      </div>
+    </div>
+
+
+  </section>
+  <!-- SECTION 3: KULINER KHAS LAMPUNG -->
+  <section class="section kuliner-section" id="kuliner">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-title">Jelajah Cita Rasa </span>
+        <h2 class="section-title">Wisata Kuliner <span class="gold-text">Khas Lampung</span></h2>
+        <div class="tapis-separator">
+          <span class="motif-diamond"></span>
+          <span class="motif-line"></span>
+          <span class="motif-diamond"></span>
+        </div>
+        <p class="section-lead">
+          Kekayaan kuliner Lampung memadukan kesegaran ikan sungai & laut dengan sambal rampai asam pedas, 
+          kelezatan durian fermentasi <em>tempoyak</em>, hingga aroma sangrai kopi robusta dataran tinggi.
+        </p>
+      </div>
+
+      <!-- Culinary Grid -->
+      <div class="kuliner-grid">
+
+        <!-- 7. Seruit -->
+<article class="kuliner-card">
+  <div class="food-thumb">
+    <img src="images/seruit.jpeg" alt="Seruit khas Lampung" loading="lazy">
+    <span class="food-badge">Tradisi Nyeruit</span>
+  </div>
+  <div class="food-content">
+    <h4 class="food-name">Seruit Ikan Bakar</h4>
+    <p class="food-desc">Ikan bakar disajikan bersama sambal terasi, rampai, dan tempoyak. Seruit biasa dinikmati ramai-ramai bersama keluarga.</p>
+    <div class="food-flavor"><span>Rasa: Gurih, pedas, dan segar</span></div>
+  </div>
+</article>
+
+<!-- 8. Tempoyak -->
+<article class="kuliner-card">
+  <div class="food-thumb">
+    <img src="images/tempoyak.jpg" alt="Tempoyak durian khas Lampung" loading="lazy">
+    <span class="food-badge">Olahan Durian</span>
+  </div>
+  <div class="food-content">
+    <h4 class="food-name">Tempoyak</h4>
+    <p class="food-desc">Daging durian yang difermentasi dan kerap diolah menjadi sambal atau dimasak bersama ikan.</p>
+    <div class="food-flavor"><span>Rasa: Asam, gurih, dan khas</span></div>
+  </div>
+</article>
+
+
+<!-- 9. Geguduh -->
+<article class="kuliner-card">
+  <div class="food-thumb">
+    <img src="images/geguduh.jpeg" alt="Geguduh pisang khas Lampung" loading="lazy">
+    <span class="food-badge">Camilan Tradisional</span>
+  </div>
+  <div class="food-content">
+    <h4 class="food-name">Geguduh</h4>
+    <p class="food-desc">Pisang yang dihaluskan, dicampur adonan, lalu digoreng hingga bagian luarnya renyah dan dalamnya lembut.</p>
+    <div class="food-flavor"><span>Rasa: Manis dan lembut</span></div>
+  </div>
+</article>
+
+<!-- 10. Lempok Durian -->
+<article class="kuliner-card">
+  <div class="food-thumb">
+    <img src="images/lempok durian.jpeg" alt="Lempok durian Lampung" loading="lazy">
+    <span class="food-badge">Oleh-Oleh Manis</span>
+  </div>
+  <div class="food-content">
+    <h4 class="food-name">Lempok Durian</h4>
+    <p class="food-desc">Olahan durian yang dimasak perlahan hingga mengental dan padat, lalu dipotong untuk dinikmati atau dijadikan oleh-oleh.</p>
+    <div class="food-flavor"><span>Rasa: Manis legit dan harum</span></div>
+  </div>
+</article>
+
+<!-- 11. Kemplang -->
+<article class="kuliner-card">
+  <div class="food-thumb">
+    <img src="images/kemplang.jpeg" alt="Kemplang ikan khas Lampung" loading="lazy">
+    <span class="food-badge">Camilan Ikan</span>
+  </div>
+  <div class="food-content">
+    <h4 class="food-name">Kemplang Panggang</h4>
+    <p class="food-desc">Kerupuk berbahan ikan yang dipanggang hingga mengembang dan renyah, biasanya disantap dengan sambal.</p>
+    <div class="food-flavor"><span>Rasa: Gurih dan renyah</span></div>
+  </div>
+</article>
+
+<!-- 12. Pindang Baung -->
+<article class="kuliner-card">
+  <div class="food-thumb">
+    <img src="images/pindang baung.jpeg" alt="Pindang ikan baung khas Lampung" loading="lazy">
+    <span class="food-badge">Masakan Ikan Sungai</span>
+  </div>
+  <div class="food-content">
+    <h4 class="food-name">Pindang Baung</h4>
+    <p class="food-desc">Ikan baung dimasak dalam kuah berbumbu rempah dengan rasa gurih, asam, dan segar.</p>
+    <div class="food-flavor"><span>Rasa: Segar, gurih, dan asam</span></div>
+  </div>
+</article>
+
+        <!-- 1. Gulai Taboh -->
+        <article class="kuliner-card">
+          <div class="food-thumb">
+            <img src="images/gulai taboh.jpeg" loading="lazy">
+            <span class="food-badge">Khas Pesisir & Pedalaman</span>
+          </div>
+          <div class="food-content">
+            <h4 class="food-name">Gulai Taboh (Iwa Tapa)</h4>
+            <p class="food-desc">
+              Gulai kuah santan kental berbumbu kunyit, lengkuas, dan kemangi. 
+              Dua varian legendaris: <em>Gulai Taboh Iwa Tapa</em> (ikan laut yang diasap berhari-hari) di daerah pesisir, 
+              serta <em>Gulai Taboh Umbu</em> (campuran rebung manis dan kacang merah) di pedalaman.
+            </p>
+            <div class="food-flavor">
+              <span>Rasa: Gurih Santan, Smoky Asap, Asam Segar</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Sekubal -->
+        <article class="kuliner-card">
+          <div class="food-thumb">
+            <img src="images/sekubal.jpeg" alt="Sekubal Ketan Bungkus Daun Pisang Lampung" loading="lazy">
+            <span class="food-badge">Penganan Hari Raya Adat</span>
+          </div>
+          <div class="food-content">
+            <h4 class="food-name">Sekubal (Ketan Gurih Lapis)</h4>
+            <p class="food-desc">
+              Kudapan sakral yang terbuat dari beras ketan dan santan kental pekat yang dibungkus daun pisang, 
+              lalu dikukus secara sabar selama 8 hingga 10 jam. Bertekstur kenyal legit gurih, biasa disantap dengan rendang atau tape ketan hitam.
+            </p>
+            <div class="food-flavor">
+              <span>Rasa: Gurih Legit, Aroma Daun Pisang Alami</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Engkak Ketan -->
+        <article class="kuliner-card">
+          <div class="food-thumb">
+            <img src="images/engkak ketan.jpeg" alt="Kue Tradisional Engkak Ketan Lampung" loading="lazy">
+            <span class="food-badge">Kue Tradisional Manis</span>
+          </div>
+          <div class="food-content">
+            <h4 class="food-name">Engkak Ketan</h4>
+            <p class="food-desc">
+              Kue basah berlapis mirip lapis legit, dibuat dari adonan tepung ketan, santan kelapa kental, gula pasir, dan kuning telur bebek. 
+              Dipanggang selapis demi selapis menghasilkan tekstur lembut, kenyal, dan rasa manis gurih yang mewah.
+            </p>
+            <div class="food-flavor">
+              <span>Rasa: Manis Lembut, Kaya Rasa Santan & Telur</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Pempek Panggang & Pempek Lampung -->
+        <article class="kuliner-card">
+          <div class="food-thumb">
+            <img src="images/pempek panggang.jpeg" alt="Pempek Panggang Khas Teluk Betung Lampung" loading="lazy">
+            <span class="food-badge">Ikon Teluk Betung</span>
+          </div>
+          <div class="food-content">
+            <h4 class="food-name">Pempek Panggang & Cuko Terasi</h4>
+            <p class="food-desc">
+              Berbeda dari daerah tetangga, pempek Lampung kaya akan daging ikan tenggiri segar dengan ciri khas pempek belah panggang 
+              yang diisi sambal cabai rawit hijau, kecap manis, dan taburan ebi gurih, serta kuah cuko pekat beraroma terasi bakar.
+            </p>
+            <div class="food-flavor">
+              <span>Rasa: Ikan Mantap, Cuko Pedas Menggigit</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Kopi Robusta Lampung -->
+        <article class="kuliner-card">
+          <div class="food-thumb">
+            <img src="images/robusta.jpeg" alt="Kopi Robusta Hitam Lampung Liwa Tanggamus" loading="lazy">
+            <span class="food-badge">Emas Hitam Sumatera</span>
+          </div>
+          <div class="food-content">
+            <h4 class="food-name">Kopi Robusta Liwa & Ulubelu</h4>
+            <p class="food-desc">
+              Lampung adalah salah satu produsen kopi Robusta terbesar di tanah air. Ditanam di tanah vulkanik Bukit Barisan (Liwa, Tanggamus, Ulu Belu). 
+              Menghasilkan body tebal, aroma cokelat hitam, rempah bersahaja, dengan keasaman rendah yang mantap.
+            </p>
+            <div class="food-flavor">
+              <span>Cita Rasa: Bold, Dark Chocolate, Karamel & Earthy</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Keripik Pisang Gang PU -->
+        <article class="kuliner-card">
+          <div class="food-thumb">
+            <img src="images/pisang kepok.jpeg" alt="Keripik Pisang Cokelat Lumer Khas Gang PU Lampung" loading="lazy">
+            <span class="food-badge">Buah Tangan Favorit</span>
+          </div>
+          <div class="food-content">
+            <h4 class="food-name">Keripik Pisang Kepok Aneka Rasa</h4>
+            <p class="food-desc">
+              Oleh-oleh paling legendaris dari sentra Gang PU Kedaton Bandar Lampung. 
+              Irisan pisang kepok tebal renyah yang dibalut serbuk cokelat pekat lumer, susu vanila, keju gurih, kopi moka, hingga balado pedas.
+            </p>
+            <div class="food-flavor">
+              <span>Rasa: Super Renyah, Cokelat Melimpah</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: KHAZANAH ADAT & BUDAYA LAMPUNG (DEEP DIVE) -->
+  <section class="section budaya-section" id="budaya">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-title">Kemegahan dan Warisan Lampung</span>
+        <h2 class="section-title"> Adat & <span class="gold-text">Budaya Lampung</span></h2>
+        <div class="tapis-separator">
+          <span class="motif-diamond"></span>
+          <span class="motif-line"></span>
+          <span class="motif-diamond"></span>
+        </div>
+        <p class="section-lead">
+          Jelajahi perhiasan mahkota Siger, kemewahan benang emas kain Tapis, tarian sakral penyambutan raja, 
+          senjata pusaka badik & terapang, hingga konstruksi tahan gempa rumah panggung Nuwou Sesat.
+        </p>
+      </div>
+
+      <!-- Cultural Sub-Navigation Tabs -->
+      <div class="budaya-tabs" role="tablist">
+        <button class="budaya-tab active" data-target="tab-siger">
+          <span class="tab-icon">👑</span> Siger & Perhiasan
+        </button>
+        <button class="budaya-tab" data-target="tab-tapis">
+          <span class="tab-icon">🧵</span> Kain Tapis & Pakaian Adat
+        </button>
+        <button class="budaya-tab" data-target="tab-tari">
+          <span class="tab-icon">💃</span> Tarian & Kesenian
+        </button>
+        <button class="budaya-tab" data-target="tab-senjata">
+          <span class="tab-icon">🗡️</span> Senjata Tradisional
+        </button>
+        <button class="budaya-tab" data-target="tab-rumah">
+          <span class="tab-icon">🏛️</span> Rumah Adat Nuwou Sesat
+        </button>
+      </div>
+
+      <!-- Tab Content Area -->
+      <div class="budaya-panels-container">
+
+                <!-- TAB 1: SIGER & PERHIASAN -->
+        <div class="budaya-panel active" id="tab-siger">
+          <div class="feature-two-col">
+            <div class="feature-text">
+              <div class="badge-gold">Pusaka Mahkota Wanita Lampung</div>
+              <h3 class="feature-heading">Makna Filosofis Mahkota Siger: Lekuk 7 vs Lekuk 9</h3>
+              <p>
+                <strong>Siger</strong> bukan sekadar hiasan kepala, melainkan mahkota kehormatan yang melambangkan 
+                keagungan martabat wanita Lampung serta lambang kepemimpinan dan silsilah leluhur. Klik kartu di bawah untuk melihat bentuk mahkotanya:
+              </p>
+              
+              <div class="siger-compare-cards">
+                <!-- Kartu 1: Siger Saibatin -->
+                <div class="siger-mini-card" data-siger="saibatin">
+                  <span class="badge-mini saibatin">Siger Saibatin (Pesisir)</span>
+                  <h4>Lekuk Tujuh (7) Pucuk</h4>
+                  <p>
+                    Memiliki 7 lekukan runcing elegan melambangkan <strong>tujuh jenjang kepemimpinan adat</strong>. 
+                    Bentuknya ramping dengan juntaian ronce melati dan kembang goyang anggun.
+                  </p>
+                </div>
+
+                <!-- Kartu 2: Siger Pepadun -->
+                <div class="siger-mini-card active" data-siger="pepadun">
+                  <span class="badge-mini pepadun">Siger Pepadun (Pedalaman)</span>
+                  <h4>Lekuk Sembilan (9) Pucuk</h4>
+                  <p>
+                    Memiliki 9 lekukan megah menyerupai tanduk kerbau/perahu kuno melambangkan <strong>sembilan marga besar (Abung Siwo Mego)</strong> dengan ornamen bertatah intan emas.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Area Gambar Visual yang Berganti Otomatis -->
+            <div class="feature-media">
+              <div class="culture-visual-box">
+                <div class="siger-interactive-diagram">
+                  
+                  <!-- Gambar 1: Siger Saibatin (Lekuk 7) -->
+                  <div id="siger-view-saibatin" class="siger-display-item" style="display: none;">
+                    <img src="images/saibatin.png" alt="Siger Saibatin">
+                  </div>
+                  
+                      <defs>
+                        <linearGradient id="goldPlate7" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#FFF9C4" /><stop offset="50%" stop-color="#D4AF37" /><stop offset="100%" stop-color="#8C6212" />
+                        </linearGradient>
+                      </defs>
+                      <path d="M 200,20 L 225,95 L 260,45 L 270,110 L 320,70 L 315,160 L 340,195 L 200,185 L 60,195 L 85,160 L 80,70 L 130,110 L 140,45 L 175,95 Z" fill="url(#goldPlate7)" stroke="#14532D" stroke-width="3" />
+                      <ellipse cx="200" cy="55" rx="7" ry="11" fill="#15803D" stroke="#FFF" stroke-width="1.5"/>
+                      <ellipse cx="260" cy="75" rx="6" ry="9" fill="#B71C1C" stroke="#FFF"/>
+                      <ellipse cx="140" cy="75" rx="6" ry="9" fill="#B71C1C" stroke="#FFF"/>
+                      <rect x="65" y="195" width="270" height="26" rx="6" fill="url(#goldPlate7)" stroke="#14532D" stroke-width="2"/>
+                      <line x1="75" y1="221" x2="75" y2="265" stroke="#D4AF37" stroke-width="2"/>
+                      <circle cx="75" cy="265" r="4" fill="#D4AF37"/>
+                      <line x1="325" y1="221" x2="325" y2="265" stroke="#D4AF37" stroke-width="2"/>
+                      <circle cx="325" cy="265" r="4" fill="#D4AF37"/>
+                    </svg>
+                  </div>
+
+                  <!-- Gambar 2: Siger Pepadun (Lekuk 9) -->
+                  <div id="siger-view-pepadun" class="siger-display-item">
+                    <img src="images/pepadun.jpeg" alt="Siger Pepadun">
+                  </div>
+                    
+                      <defs>
+                        <linearGradient id="goldPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#FFF9C4" /><stop offset="50%" stop-color="#D4AF37" /><stop offset="100%" stop-color="#8C6212" />
+                        </linearGradient>
+                      </defs>
+                      <path d="M 200,25 L 220,105 L 255,50 L 260,118 L 305,75 L 300,145 L 350,110 L 330,195 L 200,185 L 70,195 L 50,110 L 100,145 L 95,75 L 140,118 L 145,50 L 180,105 Z" fill="url(#goldPlate)" stroke="#5B141D" stroke-width="3" />
+                      <ellipse cx="200" cy="65" rx="8" ry="12" fill="#B71C1C" stroke="#FFF" stroke-width="1.5"/>
+                      <rect x="65" y="195" width="270" height="26" rx="6" fill="url(#goldPlate)" stroke="#5B141D" stroke-width="2"/>
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Keterangan Otomatis -->
+                <div class="caption-card" id="siger-caption-box">
+                  <strong id="siger-caption-title">Mahkota Siger Pepadun (Pedalaman):</strong> 
+                  <span id="siger-caption-text">Simbol kemuliaan 9 marga leluhur Abung Siwo Mego dengan lekuk menyerupai perahu kuno dan ornamen megah.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: KAIN TAPIS & PAKAIAN ADAT -->
+      <div class="budaya-panel" id="tab-tapis">
+  <div class="feature-two-col">
+    <div class="feature-text">
+      <div class="badge-gold">Tekstil Emas Mahakarya Dunia</div>
+      <h3 class="feature-heading">Kain Tapis: Benang Kapas Berbalut Emas Murni</h3>
+      <p>
+        <strong>Kain Tapis</strong> adalah salah satu jenis kerajinan tenun tradisional Lampung yang diakui dunia internasional. 
+        Dibuat dari benang kapas yang ditenun secara tradisional dengan teknik <em>cucuk</em> (sulaman) benang emas murni atau perak, 
+        memakan waktu pengerjaan berbulan-bulan hingga setahun untuk selembar kain pusaka. Klik salah satu motif untuk melihat contoh fotonya:
+      </p>
+
+      <div class="tapis-motifs-grid">
+        <div class="motif-card" data-foto="images/kapal.jpg"
+             data-judul="Motif Kapal (Jung Sarat)"
+             data-caption="Contoh kain Tapis dengan motif kapal.">
+          <h4>1. Motif Kapal (Jung Sarat)</h4>
+          <p>Motif perahu agung yang melambangkan perjalanan hidup manusia mengarungi samudra fana menuju alam keabadian, serta simbol maritim nenek moyang Lampung.</p>
+        </div>
+        <div class="motif-card" data-foto="images/pohon hayat.jpeg"
+             data-judul="Motif Pohon Hayat"
+             data-caption="Contoh kain Tapis dengan motif pohon hayat.">
+          <h4>2. Motif Pohon Hayat</h4>
+          <p>Melambangkan keselarasan antara mikrokosmos (manusia) dengan makrokosmos (alam semesta dan Sang Pencipta).</p>
+        </div>
+        <div class="motif-card" data-foto="images/sasab.jpeg"
+             data-judul="Motif Sasab &amp; Kaca"
+             data-caption="Contoh kain Tapis dengan hiasan kaca kecil.">
+          <h4>3. Motif Sasab &amp; Kaca</h4>
+          <p>Hiasan cermin kecil bulat yang disematkan di antara sulaman benang emas untuk membiaskan cahaya dan menolak energi negatif.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-media">
+      <div class="culture-visual-box">
+        <img src="images/tapis-kapal.jpg" alt="Kain Tapis Lampung" class="foto-utama">
+        <div class="caption-card">
+          <strong class="foto-judul">Motif Kapal (Jung Sarat):</strong>
+          <span class="foto-caption">Contoh kain Tapis dengan motif kapal.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+        <!-- TAB 3: TARIAN ADAT & KESENIAN -->
+       <div class="budaya-panel" id="tab-tari">
+  <div class="feature-two-col">
+    <div class="feature-text">
+      <div class="badge-gold">Seni Pertunjukan Tradisional</div>
+      <h3 class="feature-heading">Tarian Adat: Dari Sekapur Sirih Hingga Gawi Ageng</h3>
+      <p>
+        Tarian tradisional Lampung memiliki gerak yang dinamis, ritmis, namun penuh kelembutan budi pekerti. 
+        Tarian ini diiringi tabuhan gamelan khas Lampung seperti <em>Gamolan Pekhing</em> (gamelan bilah bambu purba) dan <em>Talo Balak</em>.
+        Klik salah satu tarian untuk melihat fotonya:
+      </p>
+
+      <div class="tari-cards-list">
+        <div class="tari-item" data-foto="images/sembah.jpeg"
+             data-judul="Tari Sigeh Pengaten"
+             data-caption="Tarian penyambutan tamu kehormatan.">
+          <div class="tari-header">
+            <h4>1. Tari Sigeh Pengunten (Sembah)</h4>
+            <span class="tari-role">Tarian Penyambutan Tamu Kehormatan</span>
+          </div>
+          <p>
+            Tarian sakral perpaduan kedua jurai adat untuk menyambut tamu agung. 
+            Penari wanita dengan mahkota Siger membawakan <em>Tepak</em> keemasan berisi sekapur sirih yang diserahkan dengan takzim kepada tamu utama sebagai tanda penghormatan.
+          </p>
+        </div>
+
+        <div class="tari-item" data-foto="images/melinting.jpeg"
+             data-judul="Tari Melinting"
+             data-caption="Tarian pusaka Keratuan Melinting.">
+          <div class="tari-header">
+            <h4>2. Tari Melinting</h4>
+            <span class="tari-role">Tarian Pusaka Keratuan Melinting Abad ke-16</span>
+          </div>
+          <p>
+            Diciptakan oleh Ratu Melinting Pangeran Panembahan Mas pada abad ke-16 di Labuhan Maringgai. 
+            Menampilkan kelincahan gerakan kipas di tangan penari pria dan keanggunan penari putri dengan langkah kaki cepat dan tegas.
+          </p>
+        </div>
+
+        <div class="tari-item" data-foto="images/cangget.jpeg"
+             data-judul="Tari Cangget"
+             data-caption="Tarian upacara adat Begawi Pepadun.">
+          <div class="tari-header">
+            <h4>3. Tari Cangget Agung</h4>
+            <span class="tari-role">Upacara Gawi Begawi Adat Pepadun</span>
+          </div>
+          <p>
+            Ditarikan oleh pemuda-pemudi (Muli Mekhanai) dalam upacara kenaikan gelar adat (Begawi). 
+            Menjadi ajang perkenalan santun dan musyawarah pemuda adat untuk mempererat tali persaudaraan antar-marga.
+          </p>
+        </div>
+
+        <div class="tari-item" data-foto="images/bedana.jpeg"
+             data-judul="Tari Bedana"
+             data-caption="Tarian pergaulan bernuansa Melayu-Islami.">
+          <div class="tari-header">
+            <h4>4. Tari Bedana</h4>
+            <span class="tari-role">Tarian Pergaulan Bernuansa Melayu-Islami</span>
+          </div>
+          <p>
+            Tarian penuh keceriaan yang mencerminkan keterbukaan dan rasa persaudaraan pemuda-pemudi Lampung. 
+            Diiringi alat musik gambus lunik, ketipung, dan rebana petikan irama zapin riang.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-media">
+      <div class="culture-visual-box">
+               <img src="images/sembah.jpeg" alt="Tarian adat Lampung" class="foto-utama">
+        <div class="caption-card">
+          <strong class="foto-judul">Tari Sigeh Pengaten:</strong>
+          <span class="foto-caption">Tarian penyambutan tamu kehormatan.</span>
+        </div>
+
+        </div>
+      </div>   
+    </div>    
+  </div>       
+</div>         
+
+<!-- TAB 4: SENJATA TRADISIONAL -->
+        
+      <div class="budaya-panel" id="tab-senjata">
+  <div class="feature-two-col">
+    <div class="feature-text">
+      <div class="badge-gold">Pusaka Ksatria & Pertahanan Leluhur</div>
+      <h3 class="feature-heading">Senjata Tradisional: Simbol Keberanian & Kedaulatan</h3>
+      <p>
+        Senjata tradisional Lampung tidak semata-mata alat bela diri, melainkan perlengkapan adat yang merefleksikan 
+        keberanian (<em>piil</em>), strata kepemimpinan, dan pelindung marwah keluarga besar.
+        Klik salah satu senjata untuk melihat fotonya:
+      </p>
+
+      <div class="senjata-grid-cards">
+        <div class="senjata-card" data-foto="images/terapang.jpeg"
+             data-judul="Terapang (Keris Pusaka)"
+             data-caption="Keris pusaka bangsawan Lampung.">
+       
+          <h4>Terapang (Keris Pusaka)</h4>
+          <p>
+            Senjata pusaka utama para bangsawan dan tetua adat. Berbeda dengan keris Jawa, Terapang Lampung memiliki bilah berlekuk kokoh 
+            dengan hulu (gagang) berbentuk ukiran burung garuda atau kepala naga bertatah perak dan emas. Diselipkan di depan dada pengantin pria.
+          </p>
+        </div>
+
+        <div class="senjata-card" data-foto="images/badik.jpeg"
+             data-judul="Badik Lampung"
+             data-caption="Badik, senjata tikam khas Lampung.">
+          
+          <h4>Badik Lampung</h4>
+          <p>
+            Senjata tikam berbilah tunggal melengkung tajam dengan sarung kayu langka (kemuning atau cendana). 
+            Menjadi perlengkapan wajib pria dewasa Lampung saat bepergian melintasi rimba atau menghadiri musyawarah adat.
+          </p>
+        </div>
+
+        <div class="senjata-card" data-foto="images/payan.jpeg"
+             data-judul="Payan (Tombak Panjang)"
+             data-caption="Payan, tombak pusaka pengawal keratuan.">
+          
+          <h4>Payan (Tombak Panjang)</h4>
+          <p>
+            Tombak pusaka berbilah baja panjang berpamor dengan tangkai kayu ulin keras, dihiasi rumbai bulu kuda atau benang merah. 
+            Merupakan senjata utama pasukan pengawal keratuan di Sekala Brak dan benteng Radin Inten II.
+          </p>
+        </div>
+
+        <div class="senjata-card" data-foto="images/beladau.jpeg"
+             data-judul="Beladau &amp; Chandung"
+             data-caption="Beladau dan Chandung.">
+          
+          <h4>Beladau &amp; Chandung</h4>
+          <p>
+            <em>Beladau</em> adalah pisau belati lengkung dua sisi untuk pertarungan jarak dekat, 
+            sedangkan <em>Chandung</em> merupakan golok serbaguna khas masyarakat agraris untuk membuka jalan di hutan ladang.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-media">
+      <div class="culture-visual-box">
+        <img src="images/senjata-terapang.jpg" alt="Senjata tradisional Lampung" class="foto-utama">
+        <div class="caption-card">
+          <strong class="foto-judul">Terapang (Keris Pusaka):</strong>
+          <span class="foto-caption">Keris pusaka bangsawan Lampung.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+        <!-- TAB 5: RUMAH ADAT NUWOU SESAT -->
+               <!-- TAB 5: RUMAH ADAT NUWOU SESAT -->
+        <div class="budaya-panel" id="tab-rumah">
+          <div class="feature-two-col">
+            <div class="feature-text">
+              <div class="badge-gold">Arsitektur Kayu Tahan Gempa</div>
+              <h3 class="feature-heading">Nuwou Sesat: Balai Musyawarah Kemuliaan Adat</h3>
+              <p>
+                <strong>Nuwou Sesat</strong> (atau <em>Nuwo Balak</em>) adalah rumah adat panggung khas Lampung 
+                yang difungsikan sebagai balai pertemuan agung para tetua persekutuan adat (<em>Penyimbang</em>) 
+                dalam memutuskan perkara dan menggelar upacara gawi. 
+                Dirancang dengan struktur panggung pilar kayu ulin kokoh sebagai perlindungan dari hewan buas dan kelembapan rimba tropis.
+              </p>
+
+              <div class="architecture-parts">
+                <h4>Tata Ruang &amp; Bagian Penting Nuwou Sesat:</h4>
+                <div class="parts-grid">
+                  <div class="part-item">
+                    <h5>1. Ijan Geladak</h5>
+                    <p>Tangga masuk utama di bagian depan yang dilengkapi atap teras berhias <em>Rurung Agung</em>, simbol penyambutan tamu dengan martabat luhur.</p>
+                  </div>
+                  <div class="part-item">
+                    <h5>2. Anjung-Anjung</h5>
+                    <p>Serambi depan tempat duduk bersantai para tetua adat sebelum musyawarah dimulai, sekaligus tempat menyucikan kaki.</p>
+                  </div>
+                  <div class="part-item">
+                    <h5>3. Pusiban</h5>
+                    <p>Ruang utama musyawarah sakral. Posisi duduk para Penyimbang ditentukan secara ketat berdasarkan hierarki garis adat.</p>
+                  </div>
+                  <div class="part-item">
+                    <h5>4. Tetabuhan</h5>
+                    <p>Ruangan khusus penyimpanan alat musik pusaka: gamelan bilah bambu Gamolan, gong Talo Balak, serta perangkat tari adat.</p>
+                  </div>
+                  <div class="part-item">
+                    <h5>5. Kebik Gajah</h5>
+                    <p>Kamar tidur utama berukuran luas yang dikhususkan bagi penyimbang tertua keluarga atau kepala suku adat.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="feature-media">
+              <div class="culture-visual-box">
+                <img src="images/nuwosesat.jpeg" alt="Rumah adat Nuwou Sesat" class="foto-utama">
+                <div class="caption-card">
+                  <strong>Nuwou Sesat Adat:</strong> Arsitektur vernakular panggung berbahan kayu merbau dan ulin dengan tangga Ijan Geladak bercatuk gajah penolak bala.
+                </div>
+              </div>
+            </div>
+          </div>   
+        </div>     
+
+  
+<!-- SECTION 7: TRIP PLANNER -->
+<section class="section itinerary-section" id="itinerary">
+  <div class="container">
+
+    <div class="section-header text-center">
+      <span class="sub-title">Rencanakan Petualanganmu</span>
+      <h2 class="section-title">
+        Trip Planner <span class="gold-text">Lampung</span>
+      </h2>
+
+      <div class="tapis-separator">
+        <span class="motif-diamond"></span>
+        <span class="motif-line"></span>
+        <span class="motif-diamond"></span>
+      </div>
+
+      <p class="section-lead">
+        Siapkan perjalananmu dan temukan tempat wisata serta
+        kuliner khas Lampung yang ingin kamu kunjungi.
+      </p>
+    </div>
+
+    <div class="trip-planner-container">
+
+      <form id="trip-planner-form">
+
+        <!-- 01 INFORMASI PERJALANAN -->
+        <div class="planner-card">
+
+          <div class="planner-heading">
+            <span class="planner-number">01</span>
+            <div>
+              <h3>Informasi Perjalanan</h3>
+              <p>Isi informasi dasar perjalananmu terlebih dahulu.</p>
+            </div>
+          </div>
+
+          <div class="planner-grid">
+
+            <div class="planner-field">
+              <label for="visitor-name">Nama Pengunjung</label>
+              <input type="text" id="visitor-name"
+                placeholder="Masukkan nama kamu" required>
+            </div>
+
+            <div class="planner-field">
+              <label for="departure-date">Tanggal Keberangkatan</label>
+              <input type="date" id="departure-date" required>
+            </div>
+
+            <div class="planner-field">
+              <label for="visitor-count">Jumlah Peserta</label>
+              <input type="number" id="visitor-count"
+                min="1" max="50" value="2" required>
+            </div>
+
+            <div class="planner-field">
+              <label for="travel-duration">Durasi Liburan</label>
+              <select id="travel-duration" required>
+                <option value="2">2 Hari 1 Malam</option>
+                <option value="3" selected>3 Hari 2 Malam</option>
+                <option value="5">5 Hari 4 Malam</option>
+              </select>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- 02 PILIHAN WISATA -->
+        <div class="planner-card">
+
+          <div class="planner-heading">
+            <span class="planner-number">02</span>
+            <div>
+              <h3>Minat Wisata</h3>
+              <p>Pilih jenis tempat wisata yang ingin kamu kunjungi.</p>
+            </div>
+          </div>
+
+          <div class="planner-field">
+            <label for="travel-category">Kategori Destinasi</label>
+
+            <select id="travel-category" required>
+              <option value="all">Semua Kategori</option>
+              <option value="pantai">Pantai & Kepulauan</option>
+              <option value="alam">Hutan & Suaka Alam</option>
+              <option value="geowisata">Geowisata & Vulkanik</option>
+              <option value="budaya-spot">Ikonik & Budaya</option>
+            </select>
+          </div>
+
+          <div class="planner-field">
+            <label>Dengan Siapa Kamu Bepergian?</label>
+
+            <div class="planner-radio-grid">
+
+              <label class="planner-radio">
+                <input type="radio" name="travel-companion"
+                  value="Teman / Komunitas" checked>
+                <span>Teman / Komunitas</span>
+              </label>
+
+              <label class="planner-radio">
+                <input type="radio" name="travel-companion"
+                  value="Keluarga">
+                <span> Keluarga</span>
+              </label>
+
+              <label class="planner-radio">
+                <input type="radio" name="travel-companion"
+                  value="Pasangan">
+                <span> Pasangan</span>
+              </label>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 03 PILIHAN KULINER -->
+        <div class="planner-card">
+
+          <div class="planner-heading">
+            <span class="planner-number">03</span>
+            <div>
+              <h3>Selera Kuliner</h3>
+              <p>Jangan lupa mencoba makanan khas Lampung selama perjalanan.</p>
+            </div>
+          </div>
+
+          <div class="planner-field">
+            <label for="travel-food">Kuliner yang Ingin Dicoba</label>
+
+            <select id="travel-food" required>
+              <option value="">Memuat daftar kuliner...</option>
+            </select>
+
+            <small class="planner-help">
+              Pilihan kuliner tersedia berdasarkan daftar makanan
+              yang ada di website.
+            </small>
+          </div>
+
+        </div>
+
+        <!-- 04 ANGGARAN DAN KEBUTUHAN -->
+        <div class="planner-card">
+
+          <div class="planner-heading">
+            <span class="planner-number">04</span>
+            <div>
+              <h3>Anggaran & Kebutuhan</h3>
+              <p>Sesuaikan perjalanan dengan anggaran dan transportasi.</p>
+            </div>
+          </div>
+
+          <div class="planner-grid">
+
+            <div class="planner-field">
+              <label for="travel-budget">Anggaran per Orang</label>
+
+              <select id="travel-budget" required>
+                <option value="Di bawah Rp500.000">
+                  Di bawah Rp500.000
+                </option>
+                <option value="Rp500.000 – Rp1.500.000">
+                  Rp500.000 – Rp1.500.000
+                </option>
+                <option value="Rp1.500.000 – Rp3.000.000">
+                  Rp1.500.000 – Rp3.000.000
+                </option>
+                <option value="Di atas Rp3.000.000">
+                  Di atas Rp3.000.000
+                </option>
+              </select>
+            </div>
+
+            <div class="planner-field">
+              <label for="travel-transport">Transportasi</label>
+
+              <select id="travel-transport" required>
+                <option value="Sepeda Motor">Sepeda Motor</option>
+                <option value="Mobil Pribadi / Sewa">
+                  Mobil Pribadi / Sewa
+                </option>
+                <option value="Transportasi Umum">
+                  Transportasi Umum
+                </option>
+              </select>
+            </div>
+
+          </div>
+
+          <div class="planner-field">
+            <label for="travel-needs">Catatan Tambahan</label>
+
+            <textarea id="travel-needs" rows="4"
+              placeholder="Contoh: ingin liburan santai, membawa anak kecil, atau memiliki kebutuhan tertentu."></textarea>
+          </div>
+
+        </div>
+
+        <!-- TOMBOL SUBMIT -->
+        <div class="planner-submit">
+          <button type="submit" class="btn btn-primary-gold">
+             Buat Rencana Perjalanan
+          </button>
+        </div>
+
+      </form>
+
+      <!-- HASIL TRIP PLANNER -->
+      <div class="planner-result" id="planner-result" hidden>
+
+        <div class="result-header">
+          <span class="result-badge">Rencana Perjalananmu</span>
+          <h3 id="result-title">Rekomendasi Jelajah Lampung</h3>
+          <p id="result-subtitle"></p>
+        </div>
+
+        <div class="trip-summary" id="trip-summary"></div>
+
+        <div class="planner-result-section">
+          <h3>📍 Rekomendasi Destinasi Wisata</h3>
+          <div id="result-destinations" class="result-destinations"></div>
+        </div>
+
+        <div class="planner-result-section">
+          <h3>🍽️ Kuliner Pilihanmu</h3>
+          <div id="result-food" class="result-food"></div>
+        </div>
+
+        <div class="planner-note">
+          <strong>Catatan:</strong>
+          Rekomendasi destinasi ditampilkan berdasarkan kategori dan
+          durasi yang kamu pilih. Urutan pilihan bukan rute perjalanan
+          berdasarkan jarak. Periksa kembali jarak, akses, dan kondisi
+          destinasi sebelum berangkat.
+        </div>
+
+        <div class="result-actions">
+          <button type="button" class="btn btn-outline-light"
+            id="edit-trip-btn">
+            Ubah Rencana
+          </button>
+
+          <a href="#destinasi" class="btn btn-primary-gold">
+            Lihat Destinasi
+          </a>
+
+          <a href="#kuliner" class="btn btn-outline-light">
+            Lihat Kuliner
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- SECTION 8: 15 KABUPATEN & KOTA LAMPUNG -->
+  <section class="section wilayah-section" id="wilayah">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-title">Peta Administratif & Potensi Daerah</span>
+        <h2 class="section-title">15 Kabupaten & Kota <span class="gold-text">di Lampung</span></h2>
+        <div class="tapis-separator">
+          <span class="motif-diamond"></span>
+          <span class="motif-line"></span>
+          <span class="motif-diamond"></span>
+        </div>
+        <p class="section-lead">
+          Dari ibu kota metropolitan Bandar Lampung hingga ombak internasional Krui di Pesisir Barat.
+        </p>
+      </div>
+
+      <div class="kabupaten-grid">
+        <div class="kab-card">
+          <span class="kab-badge">Kota</span>
+          <h4>Bandar Lampung</h4>
+          <p>Ibu kota provinsi, pusat sentra kuliner, Tapis, dan gerbang metropolitan ekonomi.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kota</span>
+          <h4>Metro</h4>
+          <p>Kota pendidikan berhawa asri dengan tata ruang kolonial Belanda yang rapi.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Lampung Selatan</h4>
+          <p>Pelabuhan Bakauheni, Menara Siger, Pantai Minang Rua, dan lereng Gunung Rajabasa.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Pesawaran</h4>
+          <p>Gugusan pulau eksotis: Pahawang, Kelagian, Teluk Ratai, dan air terjun Way Lalaan.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Tanggamus</h4>
+          <p>Lumba-lumba Teluk Kiluan, tebing karang Gigi Hiu, dan megahnya Gunung Tanggamus.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Pringsewu</h4>
+          <p>Sentra pertanian modern, Bukit Pangonan, dan kehangatan masyarakat multikultural.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Lampung Barat</h4>
+          <p>Bumi Sekala Brak purba, Danau Ranau, kebun kopi robusta Liwa, dan kawah Suoh.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Pesisir Barat</h4>
+          <p>Krui: Surga selancar ombak dunia, pantai berpasir putih, dan hutan damar mata kucing.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Way Kanan</h4>
+          <p>Negeri seribu air terjun: Curup Putri Malu, Curup Gangsa, dan arung jeram Way Besai.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Lampung Utara</h4>
+          <p>Pusat adat Abung Siwo Mego di Kotabumi, air terjun Curup Selampung, dan lada hitam.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Lampung Tengah</h4>
+          <p>Lumbung pangan padi dan singkong terbesar, Danau Tirta Gangga, dan tradisi Pepadun.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Lampung Timur</h4>
+          <p>Suaka Gajah Taman Nasional Way Kambas, Keratuan Melinting, dan Situs Purbakala Pugung Raharjo.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Tulang Bawang</h4>
+          <p>Jejak kerajaan kuno To-Lang-Poh-Hwang, sungai Menggala, dan tradisi kuliner ikan sungai.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Tulang Bawang Barat</h4>
+          <p>Kompleks arsitektur ikonik: Masjid As-Sobar 99 Cahaya, Balai Adat Sesat Agung, dan Patung Megalitik Relle Q-ti.</p>
+        </div>
+        <div class="kab-card">
+          <span class="kab-badge">Kabupaten</span>
+          <h4>Mesuji</h4>
+          <p>Bumi perairan rawa dan sungai di perbatasan utara Lampung, sentra perkebunan sawit dan karet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+      <!-- SECTION: VIDEO PESONA LAMPUNG (Tepat Sebelum Footer Hijau) -->
+  <section class="section video-section" id="warisan">
+    <div class="container" style="display: flex; flex-direction: column; align-items: center;">
+      <div class="section-header text-center">
+        <span class="sub-title">Sekilas Pesona Sai Bumi Ruwa Jurai</span>
+        <h2 class="section-title">Pesona Video <span class="gold-text">Tanah Lampung</span></h2>
+        <div class="tapis-separator">
+          <span class="motif-diamond"></span>
+          <span class="motif-line"></span>
+          <span class="motif-diamond"></span>
+        </div>
+        <p class="section-lead">
+          Saksikan keindahan bentang alam bahari, panorama gugusan pulau, dan kekayaan tradisi budaya Lampung dalam rangkuman video berikut.
+        </p>
+      </div>
+
+      <!-- DI SINI DITAMBAHKAN style="margin: 0 auto; display: block;"  -->
+      <div class="video-wrapper-card portrait" style="margin: 0 auto; display: block; max-width: 400px;">
+        <div class="video-container" style="margin: 0 auto;">
+          <video id="lampung-video" controls playsinline preload="metadata" poster="images/siger.jpeg" style="display: block; margin: 0 auto; width: 100%; height: 100%; object-fit: cover;">
+            <source src="music/lamsai.mp4" type="video/mp4">
+            Browser Anda tidak mendukung tag pemutar video HTML5.
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL: DETAIL WISATA & BUDAYA -->
+  <div id="info-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn" aria-label="Tutup Dialog">&times;</button>
+      <div class="modal-header-visual">
+        <img id="modal-img" src="" alt="Detail Wisata Lampung">
+        
+        <div class="modal-title-overlay">
+          <span class="modal-badge" id="modal-badge">Pantai & Pulau</span>
+          <h3 id="modal-title">Nama Tempat</h3>
+          <p id="modal-loc">Kabupaten Lokasi</p>
+          <a id="modal-map-link" href="#" target="_blank" rel="noopener">
+  Lihat di Google Maps ↗
+</a>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-quick-stats">
+          <div class="q-stat">
+            <span class="q-label">Waktu Tempuh</span>
+            <strong id="modal-travel-time">~2 Jam</strong>
+          </div>
+          <div class="q-stat">
+            <span class="q-label">Estimasi Biaya</span>
+            <strong id="modal-cost">Rp 150.000 / org</strong>
+          </div>
+          <div class="q-stat">
+            <span class="q-label">Musim Terbaik</span>
+            <strong id="modal-best-season">April - Oktober</strong>
+          </div>
+        </div>
+        <div class="modal-text-content">
+          <h4>Ulasan Eksplorasi Autentik:</h4>
+          <p id="modal-long-desc">Deskripsi mendalam tentang destinasi ini...</p>
+          
+          <h4>Tips Penting Menjelajah:</h4>
+          <ul id="modal-tips-list">
+            <li>Tips 1</li>
+            <li>Tips 2</li>
+          </ul>
+
+          <div class="modal-cta-box">
+            <span>Mau memasukkan destinasi ini ke rencana liburanmu?</span>
+            <a href="#itinerary" class="btn btn-primary-gold btn-sm" id="modal-to-quiz-btn">Rencanakan di Kuis</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: QUICK SEARCH -->
+  <div id="search-modal" class="modal-overlay" aria-hidden="true">
+    <div class="search-modal-card">
+      <div class="search-modal-header">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="global-search-input" placeholder="Ketik apa yang ingin kamu cari (misal: siger, seruit, pahawang, gajah)..." autofocus>
+        <button id="search-modal-close" class="modal-close">&times;</button>
+      </div>
+      <div class="search-modal-results" id="search-modal-results">
+        <p class="search-placeholder-msg">Ketik minimal 2 huruf untuk mulai mencari di seluruh khazanah Lampung.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top-motif">
+      <svg viewBox="0 0 1200 30" preserveAspectRatio="none" class="footer-motif-svg">
+        <pattern id="footTapis" width="40" height="30" patternUnits="userSpaceOnUse">
+          <polygon points="20,0 40,30 0,30" fill="rgba(212,175,55,0.15)"/>
+          <polygon points="20,10 30,30 10,30" fill="rgba(212,175,55,0.3)"/>
+        </pattern>
+        <rect width="1200" height="30" fill="url(#footTapis)"/>
+      </svg>
+    </div>
+
+    <div class="container footer-content">
+      <div class="footer-brand-col">
+        <div class="footer-logo">
+          <img src="images/logo.jpeg" class="footer-logo-img" alt="Logo Lampung">
+          <span class="f-title">SAI BUMI RUWA JURAI</span>
+        </div>
+        <p class="footer-desc">
+          Website ensiklopedia dan panduan perjalanan autentik Tanah Lampung. 
+          Didedikasikan untuk melestarikan keagungan budaya Saibatin dan Pepadun, 
+          serta mempromosikan destinasi bahari, alam, dan kuliner khas Lampung. 
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Navigasi </h4>
+        <ul>
+          
+          <li><a href="#destinasi">Destinasi Wisata</a></li>
+          <li><a href="#kuliner">Explor Kuliner</a></li>
+          <li><a href="#budaya">Adat dan Budaya</a></li>
+          <li><a href="#itinerary">Trip Planner Kuis</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-heritage-col">
+        <h4>Semangat Keberagaman</h4>
+        <div class="quote-footer">
+          <p>
+            <em>"Bumi sai tano dipersatuko, ruwa jurai saling tulung nuju kemuliaan jama-jama."</em>
+          </p>
+          <small>— Pepatah Kerukunan Marga Lampung</small>
+        </div>
+      
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container bottom-flex">
+        <p>&copy; 2026 Sai Bumi Ruwa Jurai. Dibuat dengan penuh rasa cinta pada kebudayaan Lampung.</p>
+        <div class="tabik-pun">
+          <span>TABIK PUN ! YA PUN</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

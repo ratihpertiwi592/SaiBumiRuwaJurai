@@ -1,0 +1,3045 @@
+/* ==========================================================================
+   SAI BUMI RUWA JURAI — STYLESHEET
+   Desain Eksplorasi Khazanah Budaya & Wisata Tanah Lampung
+   Tema: Hijau Zamrud Segar & Hutan Sumatra, Kuning Siger Keemasan & Putih Bersih
+   ========================================================================== */
+
+:root {
+  /* Palet Warna Utama: Hijau Segar, Kuning Siger & Putih Bersih */
+  --color-green-dark: #064e3b;        
+  --color-primary: #15803d;           
+  --color-primary-dark: #14532d;      
+  --color-primary-light: #22c55e;     
+  --color-green-soft: #dcfce7;        
+  --color-green-badge: #bbf7d0;      
+  --color-green-border: rgba(22, 163, 74, 0.22); 
+
+  --color-yellow: #f5b738;            
+  --color-yellow-bright: #ffd166;   
+  --color-gold: #e5a93b;             
+  --color-gold-light: #fef08a;        
+  --color-gold-dark: #b47d16;         
+
+  --color-accent-blue: #0284c7;       
+  --color-white: #ffffff;             
+  --color-sand: #f6fcf8;              
+  --color-sand-muted: #eaf8ef;        
+  --color-dark: #052e16;              
+  --color-dark-surface: #0a3d24;      
+  --color-text-main: #0f2e1b;        
+  --color-text-muted: #335c43;        
+
+  /* Gradien Harmoni Hijau & Kuning */
+  --grad-gold: linear-gradient(135deg, #FFF399 0%, #F5B738 50%, #C98B12 100%);
+  --grad-green: linear-gradient(135deg, #16a34a 0%, #14532d 100%);
+  --grad-hero: linear-gradient(
+    to bottom,
+    rgba(12, 68, 38, 0.78) 0%,
+    rgba(22, 130, 68, 0.35) 45%,
+    rgba(12, 68, 38, 0.92) 100%
+  );
+
+  /* Tipografi Eksklusif: Playfair Display & Plus Jakarta Sans */
+  --font-serif-royal: 'Playfair Display', Georgia, serif;
+  --font-serif-body: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+ 
+  --shadow-sm: 0 4px 14px rgba(21, 128, 61, 0.08);
+  --shadow-md: 0 8px 26px rgba(21, 128, 61, 0.12);
+  --shadow-lg: 0 16px 38px rgba(21, 128, 61, 0.16);
+  --shadow-gold: 0 8px 25px rgba(245, 183, 56, 0.4);
+  --shadow-card: 0 10px 30px rgba(21, 128, 61, 0.1);
+
+  
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* RESET & DASAR */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-sans);
+   background-color: #e3f1e7;
+  color: var(--color-text-main);
+  line-height: 1.65;
+  overflow-x: hidden;
+  position: relative;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  transition: var(--transition);
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* AMBIENT GLOW (Hijau Segar & Emas Siger) */
+.ambient-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(140px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.18;
+}
+
+.glow-top {
+  top: -150px;
+  right: -100px;
+  background: radial-gradient(circle, var(--color-yellow) 0%, transparent 70%);
+}
+
+.glow-middle {
+  top: 1800px;
+  left: -200px;
+  background: radial-gradient(circle, #22c55e 0%, transparent 70%);
+}
+
+/* ==========================================================================
+   MAIN HEADER & NAV (Putih Bersih & Aksen Hijau/Kuning)
+   ========================================================================== */
+.main-header {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(45, 106, 79, 0.938);
+  z-index: 99;
+  box-shadow: 0 4px 20px rgba(10, 112, 78, 0.04);
+  transition: var(--transition);
+}
+.header-container {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 12px 24px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 0 0 auto;
+}
+
+.brand-logo-img {
+  display: block;
+  width: 72px;
+  height: 72px;
+  flex: 0 0 72px;
+  object-fit: contain;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-bottom {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+  border-top: 0;
+}
+
+.header-bottom .nav-list {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.siger-icon-wrap {
+  width: 48px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.siger-svg-logo {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 2px 4px rgba(245, 183, 56, 0.35));
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title {
+  font-family: var(--font-serif-royal);
+  font-size: 1.18rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--color-primary-dark);
+  line-height: 1.1;
+}
+
+.brand-subtitle {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #15803d;
+  letter-spacing: 0.5px;
+}
+
+/* Nav Desktop */
+.nav-desktop .nav-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-link {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+  position: relative;
+  padding: 6px 0;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--color-yellow);
+  transition: var(--transition);
+}
+
+.nav-link:hover, .nav-link.active {
+  color: var(--color-primary);
+}
+
+.nav-link:hover::after, .nav-link.active::after {
+  width: 100%;
+}
+
+.header-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-round-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-sand-muted);
+  color: var(--color-text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(45, 106, 79, 0.12);
+}
+
+.icon-round-btn:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+/* Tombol Global */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: var(--transition);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-sm {
+  padding: 8px 18px;
+  font-size: 0.85rem;
+  border-radius: var(--radius-pill);
+}
+
+.btn-primary-gold {
+  background: var(--grad-gold);
+  color: var(--color-green-dark);
+  box-shadow: 0 4px 15px rgba(245, 183, 56, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  font-weight: 800;
+}
+
+.btn-primary-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(245, 183, 56, 0.55);
+  filter: brightness(1.06);
+}
+
+.btn-outline-light {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--color-white);
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(8px);
+}
+
+.btn-outline-light:hover {
+  background: var(--color-white);
+  color: var(--color-green-dark);
+  transform: translateY(-2px);
+}
+
+.btn-glass {
+  background: rgba(245, 183, 56, 0.18);
+  color: var(--color-yellow-bright);
+  border: 1px solid rgba(245, 183, 56, 0.35);
+  backdrop-filter: blur(8px);
+}
+
+.btn-glass:hover {
+  background: rgba(245, 183, 56, 0.3);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+/* Mobile Toggle */
+.mobile-toggle-btn {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  width: 32px;
+  padding: 4px 0;
+}
+
+.mobile-toggle-btn .bar {
+  width: 100%;
+  height: 2.5px;
+  background-color: var(--color-primary-dark);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+
+/* Mobile Drawer */
+.mobile-nav-drawer {
+  position: fixed;
+  top: 0;
+  right: -320px;
+  width: 300px;
+  height: 100vh;
+  background: var(--color-green-dark);
+  color: var(--color-sand);
+  z-index: 1000;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+  padding: 24px;
+}
+
+.mobile-nav-drawer.active {
+  right: 0;
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(245, 183, 56, 0.25);
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+
+.drawer-title {
+  font-family: var(--font-serif-royal);
+  font-size: 1.15rem;
+  color: var(--color-yellow);
+}
+
+.close-btn {
+  font-size: 1.8rem;
+  color: var(--color-sand);
+}
+
+.drawer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.drawer-link {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-sand-muted);
+  padding: 6px 0;
+  display: block;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.drawer-link:hover {
+  color: var(--color-yellow);
+  padding-left: 8px;
+}
+
+.drawer-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(245, 183, 56, 0.2);
+}
+
+.drawer-motto {
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--color-gold-light);
+}
+
+/* ==========================================================================
+   HERO SECTION (Kemegahan Menara Siger — Playfair Display Font)
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  background: #0f3d2e url('images/SIGER BG.jpeg') center 42% / cover no-repeat;
+  color: var(--color-white);
+  padding: 130px 0 90px;
+  overflow: hidden;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(12, 68, 38, 0.78) 0%,
+    rgba(22, 130, 68, 0.32) 45%,
+    rgba(12, 68, 38, 0.92) 100%
+  );
+  z-index: 1;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.hero-tagline {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: var(--color-gold-light);
+  margin-bottom: 20px;
+  opacity: 0.95;
+}
+
+.hero-title {
+  font-family: var(--font-serif-royal);
+  font-size: 4.8rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+  color: var(--color-white);
+  margin-bottom: 24px;
+  text-shadow: 0 4px 30px rgba(0, 0, 0, 0.7);
+}
+
+.hero-highlight {
+  font-family: var(--font-serif-royal);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.05em;
+  color: var(--color-yellow);
+  background: linear-gradient(135deg, #FFF9C4 0%, #F5B738 50%, #E5A93B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  text-shadow: 0 0 40px rgba(245, 183, 56, 0.35);
+}
+
+.hero-description {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.92);
+  line-height: 1.8;
+  margin-bottom: 36px;
+  max-width: 600px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.pill-btn {
+  border-radius: var(--radius-pill);
+  padding: 13px 32px;
+  font-size: 0.95rem;
+}
+
+/* Indikator Scroll di Kanan Bawah */
+.hero-scroll-hint {
+  position: absolute;
+  bottom: 34px;
+  right: 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  z-index: 10;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.hero-scroll-hint:hover {
+  color: var(--color-yellow);
+  transform: translateY(2px);
+}
+
+.scroll-arrow-icon {
+  animation: scrollArrowBounce 1.8s infinite ease-in-out;
+}
+
+@keyframes scrollArrowBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+/* ==========================================================================
+   SECTIONS: HEADERS & TAPIS SEPARATORS
+   ========================================================================== */
+.section {
+  padding: 90px 0;
+  position: relative;
+}
+
+.section-header {
+  margin-bottom: 50px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.sub-title {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-family: var(--font-serif-royal);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  line-height: 1.2;
+}
+
+/* Motif Tapis Divider */
+.tapis-separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 18px auto 22px;
+}
+
+.motif-line {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+.motif-diamond {
+  width: 10px;
+  height: 10px;
+  background: var(--color-gold);
+  transform: rotate(45deg);
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+.section-lead {
+  font-size: 1.08rem;
+  color: var(--color-text-muted);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   SECTION 1: FILOSOFI PIIL PESENGGIRI
+   ========================================================================== */
+.filosofi-section {
+  background: var(--color-sand);
+}
+
+.filosofi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-bottom: 50px;
+}
+
+.filosofi-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 30px 24px;
+  box-shadow: 0 4px 16px rgba(21, 128, 61, 0.08);
+  border: 1.5px solid rgba(22, 163, 74, 0.22);
+  position: relative;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.filosofi-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 35px rgba(21, 128, 61, 0.18);
+  border-color: #16a34a;
+}
+
+.card-num {
+  font-family: var(--font-serif-royal);
+  font-size: 2rem;
+  font-weight: 800;
+  color: rgba(22, 163, 74, 0.25);
+  line-height: 1;
+  position: absolute;
+  top: 20px;
+  right: 24px;
+}
+
+.icon-wrap {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--color-green-soft);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border: 1px solid rgba(22, 163, 74, 0.25);
+}
+
+.filosofi-card:hover .icon-wrap {
+  background: var(--color-primary);
+  color: #ffd166;
+}
+
+.filosofi-name {
+  font-family: var(--font-serif-royal);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 4px;
+}
+
+.filosofi-sub {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-gold-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.filosofi-desc {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 18px;
+  flex-grow: 1;
+}
+
+.filosofi-proverb {
+  font-family: var(--font-serif-body);
+  font-size: 0.98rem;
+  color: var(--color-primary);
+  border-top: 1px dashed rgba(27, 77, 62, 0.15);
+  padding-top: 12px;
+}
+
+/* Dua Jurai Compare Banner */
+.two-jurai-box {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid rgba(212, 175, 55, 0.35);
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  overflow: hidden;
+}
+
+.jurai-col {
+  padding: 40px;
+}
+
+.saibatin-col {
+  background: linear-gradient(135deg, rgba(27, 77, 62, 0.03), rgba(212, 175, 55, 0.05));
+}
+
+.pepadun-col {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.05), rgba(27, 77, 62, 0.03));
+}
+
+.jurai-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: var(--color-white);
+  margin-bottom: 12px;
+}
+
+.pepadun-col .jurai-tag {
+  background: var(--color-gold-dark);
+}
+
+.jurai-col h3 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.5rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 12px;
+}
+
+.jurai-summary {
+  font-size: 0.95rem;
+  color: var(--color-text-main);
+  line-height: 1.7;
+}
+
+.jurai-divider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--color-sand-muted);
+  height: 100%;
+  border-left: 1px solid rgba(27, 77, 62, 0.08);
+  border-right: 1px solid rgba(27, 77, 62, 0.08);
+}
+
+.jurai-symbol {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-gold);
+  color: var(--color-primary-dark);
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.jurai-divider-text {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   SECTION 2: DESTINASI WISATA PILIHAN
+   ========================================================================== */
+.destinasi-section {
+  background: #d3e9db;
+}
+
+
+.filter-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.filter-tabs-wrapper {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  padding: 10px 22px;
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+  font-weight: 700;
+  font-size: 0.92rem;
+  border: 1.5px solid rgba(22, 163, 74, 0.25);
+}
+
+.filter-tab:hover, .filter-tab.active {
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 16px rgba(21, 128, 61, 0.35);
+}
+
+.search-input-wrapper {
+  position: relative;
+  min-width: 300px;
+}
+
+.search-input-wrapper input {
+  width: 100%;
+  padding: 12px 18px 12px 42px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(27, 77, 62, 0.15);
+  background: var(--color-white);
+  font-family: inherit;
+  font-size: 0.9rem;
+  outline: none;
+  transition: var(--transition);
+}
+
+.search-input-wrapper input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(27, 77, 62, 0.1);
+}
+
+.search-input-wrapper .search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+}
+
+/* Destinasi Grid & Cards */
+.destinasi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.destinasi-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(27, 77, 62, 0.08);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.destinasi-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(212, 175, 55, 0.5);
+}
+
+.card-thumb {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #2b2626;
+}
+
+.card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.destinasi-card:hover .card-thumb img {
+  transform: scale(1.08);
+}
+
+.badge-cat {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+
+.badge-cat.pantai { background: var(--color-accent-blue); }
+.badge-cat.alam { background: var(--color-accent-green); }
+.badge-cat.geowisata { background: #b23b23; }
+.badge-cat.budaya-spot { background: var(--color-primary); }
+
+.badge-loc {
+  position: absolute;
+  bottom: 12px;
+  left: 14px;
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(20, 18, 18, 0.85);
+  color: var(--color-gold-light);
+  backdrop-filter: blur(4px);
+}
+
+.card-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
+}
+
+.meta-rating {
+  font-weight: 700;
+  color: #d97706;
+}
+
+.card-title {
+  font-family: var(--font-serif-royal);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+
+.card-excerpt {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.card-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tag {
+  background: var(--color-sand-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  color: var(--color-primary);
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(27, 77, 62, 0.08);
+  padding-top: 16px;
+}
+
+.price-hint {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.btn-detail-modal {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.btn-detail-modal:hover {
+  color: var(--color-gold-dark);
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   SECTION 3: KHAZANAH ADAT & BUDAYA (DEEP DIVE)
+   ========================================================================== */
+.budaya-section {
+  background: #e3f1e7; 
+}
+
+.budaya-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.budaya-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+  font-size: 0.95rem;
+  font-weight: 700;
+  border: 1.5px solid rgba(22, 163, 74, 0.25);
+}
+
+.budaya-tab:hover, .budaya-tab.active {
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-yellow);
+  box-shadow: 0 6px 20px rgba(21, 128, 61, 0.35);
+}
+
+.budaya-panel {
+  display: none;
+  animation: fadeIn 0.4s ease;
+}
+
+.budaya-panel.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.feature-two-col {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 50px;
+  align-items: center;
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 44px;
+  border: 1px solid rgba(27, 77, 62, 0.1);
+  box-shadow: var(--shadow-md);
+}
+
+.badge-gold {
+  display: inline-block;
+  background: rgba(212, 175, 55, 0.18);
+  color: var(--color-gold-dark);
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 14px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 14px;
+}
+
+.feature-heading {
+  font-family: var(--font-serif-royal);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 16px;
+  line-height: 1.25;
+}
+
+.feature-text p {
+  font-size: 0.98rem;
+  color: var(--color-text-main);
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+
+/* Siger Compare Cards */
+.siger-compare-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.siger-mini-card {
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.25s ease;
+  position: relative;
+  user-select: none;
+}
+/* ===== KARTU SIGER ===== */
+.siger-mini-card {
+  background: var(--color-sand);
+  border: 2px solid rgba(22, 163, 74, 0.18);
+  border-radius: 14px;
+  padding: 44px 24px 24px; /* atas lebih besar supaya label "Dilihat" tidak menimpa judul */
+}
+.siger-mini-card.active {
+  padding-left: 20px; /* dikurangi 4px karena garis kiri aktif lebih tebal */
+}
+.badge-mini {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-gold-dark);
+  margin-bottom: 8px;
+}
+.siger-mini-card h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.1rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 8px;
+}
+.feature-text .siger-mini-card p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+/* Tapis Motif Cards */
+.tapis-motifs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.motif-card {
+  background: var(--color-sand);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  border-top: 3px solid var(--color-gold);
+}
+
+.motif-card h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 0.95rem;
+  color: var(--color-primary);
+  margin-bottom: 6px;
+}
+
+.motif-card p {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+.tapis-pattern-visual {
+  background: var(--color-primary-dark);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-top: 10px;
+}
+
+.pattern-header {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-gold);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.tapis-svg-strip {
+  width: 100%;
+  height: 50px;
+  border-radius: 4px;
+}
+
+/* Tari List Items */
+.tari-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tari-item {
+  background: var(--color-sand);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  border-left: 4px solid var(--color-gold);
+}
+
+.tari-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.tari-header h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.1rem;
+  color: var(--color-primary-dark);
+}
+
+.tari-role {
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: rgba(27, 77, 62, 0.1);
+  color: var(--color-primary);
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.music-spotlight {
+  background: var(--color-primary-dark);
+  color: var(--color-sand);
+  padding: 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.music-spotlight h4 {
+  font-family: var(--font-serif-royal);
+  color: var(--color-gold);
+  margin-bottom: 8px;
+}
+
+.music-spotlight p {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.instrument-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.instrument-chips span {
+  font-size: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  color: var(--color-gold-light);
+}
+
+/* Senjata Cards */
+.senjata-grid-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.senjata-card {
+  background: var(--color-sand);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  border-bottom: 3px solid var(--color-primary);
+}
+
+.senjata-icon {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.senjata-card h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.05rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 6px;
+}
+
+.senjata-card p {
+  font-size: 0.86rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+  margin-bottom: 0;
+}
+
+/* Nuwou Sesat Parts */
+.architecture-parts h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.1rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 12px;
+}
+
+.parts-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.part-item {
+  background: var(--color-sand);
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-gold);
+}
+
+.part-item h5 {
+  font-family: var(--font-serif-royal);
+  font-size: 0.95rem;
+  color: var(--color-primary);
+  margin-bottom: 4px;
+}
+
+.part-item p {
+  font-size: 0.86rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   SECTION 4: KULINER KHAS LAMPUNG
+   ========================================================================== */
+.kuliner-section {
+  background: #e3f1e7;
+}
+
+/* Spotlight Seruit */
+.seruit-spotlight-box {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 44px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+  border: 1.5px solid rgba(212, 175, 55, 0.35);
+  margin-bottom: 50px;
+}
+
+.seruit-title {
+  font-family: var(--font-serif-royal);
+  font-size: 2.2rem;
+  color: var(--color-primary-dark);
+  margin: 10px 0 16px;
+  line-height: 1.25;
+}
+
+.seruit-steps h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.1rem;
+  color: var(--color-primary);
+  margin: 20px 0 12px;
+}
+
+.steps-list {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.steps-list li {
+  font-size: 0.92rem;
+  color: var(--color-text-main);
+  line-height: 1.6;
+}
+
+.steps-list strong {
+  color: var(--color-primary);
+}
+
+.seruit-media {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.seruit-img {
+  border-radius: var(--radius-lg);
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  box-shadow: var(--shadow-lg);
+}
+
+.seruit-quote {
+  font-family: var(--font-serif-body);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--color-primary-dark);
+  background: var(--color-sand);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--color-gold);
+  text-align: center;
+}
+
+/* Kuliner Grid */
+.kuliner-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.kuliner-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(27, 77, 62, 0.08);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.kuliner-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-gold);
+}
+
+.food-thumb {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.food-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.kuliner-card:hover .food-thumb img {
+  transform: scale(1.06);
+}
+
+.food-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.food-content {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.food-name {
+  font-family: var(--font-serif-royal);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 8px;
+}
+
+.food-desc {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.food-flavor {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-gold-dark);
+  background: var(--color-sand);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-gold);
+}
+
+/* ==========================================================================
+   SECTION 5: SEJARAH & ASAL USUL LAMPUNG (TIMELINE)
+   ========================================================================== */
+.sejarah-section {
+  background: var(--color-sand);
+}
+
+.timeline-container {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.timeline-container::after {
+  content: '';
+  position: absolute;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--color-gold), var(--color-primary), var(--color-gold));
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.timeline-item {
+  padding: 10px 40px;
+  position: relative;
+  width: 50%;
+}
+
+.timeline-item.left {
+  left: 0;
+  text-align: right;
+}
+
+.timeline-item.right {
+  left: 50%;
+  text-align: left;
+}
+
+.timeline-dot {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background: var(--color-gold);
+  border: 4px solid var(--color-primary-dark);
+  border-radius: 50%;
+  top: 24px;
+  z-index: 2;
+  box-shadow: 0 0 10px var(--color-gold);
+}
+
+.timeline-item.left .timeline-dot {
+  right: -9px;
+}
+
+.timeline-item.right .timeline-dot {
+  left: -9px;
+}
+
+.timeline-content {
+  background: var(--color-white);
+  padding: 26px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(27, 77, 62, 0.08);
+  transition: var(--transition);
+}
+
+.timeline-content:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-gold);
+}
+
+.timeline-year {
+  display: inline-block;
+  font-family: var(--font-serif-royal);
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 6px;
+}
+
+.timeline-title {
+  font-family: var(--font-serif-royal);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.timeline-content p {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+.timeline-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(212, 175, 55, 0.15);
+  color: var(--color-gold-dark);
+}
+
+/* ==========================================================================
+   SECTION 6: AKSARA LAMPUNG & KAMUS
+   ========================================================================== */
+.aksara-section {
+  background: var(--color-sand-muted);
+}
+
+.aksara-interactive-box {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(27, 77, 62, 0.1);
+  margin-bottom: 40px;
+}
+
+.aksara-chart-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.aksara-chart-header h3 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.5rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 6px;
+}
+
+.aksara-chart-header p {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+}
+
+.aksara-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.letter-card {
+  background: var(--color-sand);
+  border: 1.5px solid rgba(27, 77, 62, 0.1);
+  border-radius: var(--radius-md);
+  padding: 12px 6px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.letter-card:hover, .letter-card.selected {
+  background: var(--color-primary-dark);
+  color: var(--color-gold-light);
+  border-color: var(--color-gold);
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: var(--shadow-gold);
+}
+
+.had-char {
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.latin-char {
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+.letter-detail-box {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: var(--color-primary-dark);
+  color: var(--color-sand);
+  padding: 20px 28px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-gold);
+}
+
+.detail-char {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--color-gold);
+  line-height: 1;
+  min-width: 60px;
+  text-align: center;
+}
+
+.detail-info h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.25rem;
+  color: var(--color-white);
+  margin-bottom: 4px;
+}
+
+.detail-info p {
+  font-size: 0.95rem;
+  color: var(--color-gold-light);
+  margin-bottom: 4px;
+}
+
+.detail-info small {
+  font-size: 0.78rem;
+  opacity: 0.7;
+}
+
+/* Dialect Table */
+.dialect-comparison-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(27, 77, 62, 0.08);
+}
+
+.dialect-comparison-card .card-header {
+  margin-bottom: 20px;
+}
+
+.dialect-comparison-card h3 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.35rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 6px;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.dialect-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.dialect-table th, .dialect-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid rgba(27, 77, 62, 0.08);
+}
+
+.dialect-table th {
+  background: var(--color-primary-dark);
+  color: var(--color-gold-light);
+  font-family: var(--font-serif-royal);
+  font-size: 0.88rem;
+  letter-spacing: 0.5px;
+}
+
+.badge-dialect {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+}
+
+.badge-dialect.a {
+  background: rgba(27, 77, 62, 0.1);
+  color: var(--color-primary);
+}
+
+.badge-dialect.o {
+  background: rgba(212, 175, 55, 0.2);
+  color: var(--color-gold-dark);
+}
+
+
+/* ==========================================================
+   SECTION 7: TRIP PLANNER LAMPUNG
+   ========================================================== */
+
+.itinerary-section {
+    background: #f4f1e8;
+    padding: 85px 0;
+}
+
+.trip-planner-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* FORM CARD */
+
+.planner-card {
+    background: #fffefa;
+    padding: 36px 40px;
+    margin-bottom: 25px;
+    border: 1px solid #e7e4d9;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(34, 63, 47, 0.045);
+}
+
+.planner-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.planner-number {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf0e7;
+    color: #a47e3e;
+    border-radius: 50%;
+    font-family: var(--font-serif-royal);
+    font-size: 1.15rem;
+}
+
+.planner-heading h3 {
+    font-family: var(--font-serif-royal);
+    font-size: 1.45rem;
+    font-weight: 500;
+    color: #234b3b;
+    margin: 0 0 6px;
+}
+
+.planner-heading p {
+    color: #77786e;
+    font-size: 0.88rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* GRID FORM */
+
+.planner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 30px;
+}
+
+.planner-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.planner-grid .planner-field {
+    margin-bottom: 0;
+}
+
+.planner-field label {
+    color: #294c3d;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.planner-field input,
+.planner-field select,
+.planner-field textarea {
+    width: 100%;
+    min-height: 49px;
+    padding: 12px 15px;
+    border: 1px solid #d9ddcf;
+    border-radius: 6px;
+    background: #fafaf6;
+    color: #3c443b;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.25s, background 0.25s;
+}
+
+.planner-field input:focus,
+.planner-field select:focus,
+.planner-field textarea:focus {
+    border-color: #a98243;
+    background: #fffefa;
+    box-shadow: 0 0 0 3px rgba(169, 130, 67, 0.08);
+}
+
+.planner-field textarea {
+    resize: vertical;
+    min-height: 115px;
+    line-height: 1.6;
+}
+
+.planner-help {
+    color: #858579;
+    font-size: 0.79rem;
+    line-height: 1.5;
+}
+
+/* PILIHAN TEMAN PERJALANAN */
+
+.planner-radio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.planner-radio {
+    display: flex;
+    cursor: pointer;
+}
+
+.planner-radio input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.planner-radio span {
+    width: 100%;
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 10px;
+    border: 1px solid #d9ddcf;
+    border-radius: 6px;
+    background: #fafaf6;
+    color: #555b50;
+    text-align: center;
+    font-size: 0.85rem;
+    transition: 0.2s ease;
+}
+
+.planner-radio:hover span {
+    border-color: #a98243;
+}
+
+.planner-radio input:checked + span {
+    background: #eaf0e8;
+    border-color: #456b54;
+    color: #234b3b;
+    font-weight: 600;
+}
+
+.planner-radio input:focus-visible + span {
+    outline: 2px solid #a98243;
+    outline-offset: 3px;
+}
+
+/* TOMBOL BUAT RENCANA */
+
+.planner-submit {
+    display: flex;
+    justify-content: center;
+    margin: 35px 0 50px;
+}
+
+.planner-submit button {
+    min-width: 290px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    background: #294c3d;
+    color: #fff;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.planner-submit button:hover {
+    background: #193b2d;
+    transform: translateY(-2px);
+}
+
+/* HASIL PERJALANAN */
+
+.planner-result {
+    background: #fffefa;
+    padding: 42px;
+    border: 1px solid #e7e4d9;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(34, 63, 47, 0.05);
+    animation: fadeIn 0.4s ease;
+    scroll-margin-top: 100px;
+}
+
+.planner-result[hidden],
+#trip-planner-form[hidden] {
+    display: none !important;
+}
+
+.result-header {
+    text-align: center;
+    border-bottom: 1px solid #e2e1d7;
+    padding-bottom: 28px;
+    margin-bottom: 30px;
+}
+
+.result-badge {
+    display: inline-block;
+    background: #edf0e7;
+    color: #456b54;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 0.77rem;
+    font-weight: 600;
+    margin-bottom: 13px;
+}
+
+.result-header h3 {
+    font-family: var(--font-serif-royal);
+    font-size: 2rem;
+    font-weight: 500;
+    color: #234b3b;
+    margin-bottom: 9px;
+}
+
+.result-header p {
+    color: #77786e;
+    font-size: 0.9rem;
+}
+
+/* RINGKASAN PERJALANAN */
+
+.trip-summary {
+    background: #f5f3eb;
+    border: 1px solid #e8e4d8;
+    border-radius: 8px;
+    padding: 28px;
+    margin-bottom: 35px;
+}
+
+.trip-summary h4 {
+    font-family: var(--font-serif-royal);
+    color: #234b3b;
+    font-size: 1.35rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.trip-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px 30px;
+}
+
+.trip-summary-grid p {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: #666a60;
+    overflow-wrap: anywhere;
+    margin: 0;
+}
+
+.trip-summary-grid strong {
+    color: #294c3d;
+    font-weight: 600;
+}
+
+/* BAGIAN REKOMENDASI */
+
+.planner-result-section {
+    margin-bottom: 35px;
+}
+
+.planner-result-section > h3 {
+    font-family: var(--font-serif-royal);
+    font-size: 1.45rem;
+    font-weight: 500;
+    color: #234b3b;
+    margin-bottom: 22px;
+}
+
+/* KARTU DESTINASI */
+
+.result-destinations {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.result-destination-card,
+.result-food-card {
+    background: #faf9f3;
+    border: 1px solid #e5e3d8;
+    border-radius: 8px;
+    padding: 25px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.result-destination-card:hover,
+.result-food-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 14px rgba(34, 63, 47, 0.07);
+}
+
+.destination-number {
+    display: inline-block;
+    color: #a98243;
+    font-size: 0.77rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.result-destination-card h4,
+.result-food-card h4 {
+    font-family: var(--font-serif-royal);
+    color: #234b3b;
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.destination-category {
+    display: inline-block;
+    background: #edf0e7;
+    color: #456b54;
+    font-size: 0.76rem;
+    padding: 6px 11px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.destination-location {
+    color: #a17b3e;
+    font-size: 0.84rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.result-destination-card p,
+.result-food-card p {
+    color: #686b62;
+    font-size: 0.88rem;
+    line-height: 1.75;
+    margin-bottom: 14px;
+}
+
+.result-food-card > span {
+    display: inline-block;
+    color: #a17b3e;
+    font-size: 0.84rem;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* TOMBOL DETAIL WISATA */
+
+.result-destination-card .btn-detail-modal {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background: #294c3d;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.result-destination-card .btn-detail-modal:hover {
+    background: #193b2d;
+}
+
+/* CATATAN PERJALANAN */
+
+.planner-note {
+    background: #f5f3eb;
+    border-left: 4px solid #c49b55;
+    border-radius: 5px;
+    padding: 18px 20px;
+    color: #6f7167;
+    font-size: 0.85rem;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+/* TOMBOL HASIL */
+
+.result-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.result-actions .btn {
+    border-radius: 5px;
+    padding: 12px 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .trip-planner-container {
+        padding: 0 10px;
+    }
+
+    .planner-card {
+        padding: 28px 24px;
+    }
+
+    .planner-result {
+        padding: 30px 24px;
+    }
+
+    .planner-radio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .result-destinations {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .itinerary-section {
+        padding: 60px 0;
+    }
+
+    .planner-card {
+        padding: 24px 18px;
+        margin-bottom: 18px;
+    }
+
+    .planner-heading {
+        gap: 13px;
+        margin-bottom: 24px;
+    }
+
+    .planner-heading h3 {
+        font-size: 1.2rem;
+    }
+
+    .planner-heading p {
+        font-size: 0.82rem;
+    }
+
+    .planner-number {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    .planner-grid,
+    .trip-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-result {
+        padding: 24px 17px;
+    }
+
+    .trip-summary {
+        padding: 20px 17px;
+    }
+
+    .result-header h3 {
+        font-size: 1.55rem;
+    }
+
+    .result-destination-card,
+    .result-food-card {
+        padding: 20px;
+    }
+
+    .planner-submit button {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .result-actions {
+        flex-direction: column;
+    }
+
+    .result-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+
+/* ==========================================================================
+   SECTION 8: 15 KABUPATEN & KOTA LAMPUNG
+   ========================================================================== */
+.wilayah-section {
+  background: #d3e9db; 
+}
+
+.kabupaten-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.kab-card {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(27, 77, 62, 0.08);
+  transition: var(--transition);
+}
+
+.kab-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-gold);
+}
+
+.kab-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background: rgba(27, 77, 62, 0.08);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.kab-card h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.05rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 6px;
+}
+
+.kab-card p {
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ==========================================================================
+   MODALS
+   ========================================================================== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 18, 18, 0.8);
+  backdrop-filter: blur(8px);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  transform: scale(0.95);
+  transition: transform 0.3s ease;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+
+.modal-overlay.active .modal-card {
+  transform: scale(1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(20, 18, 18, 0.6);
+  color: var(--color-white);
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal-close:hover {
+  background: var(--color-primary);
+}
+
+.modal-header-visual {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #082118;
+}
+
+.modal-header-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal-title-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 30px 24px 16px;
+  background: linear-gradient(to top, rgba(20, 18, 18, 0.95), transparent);
+  color: var(--color-white);
+}
+
+.modal-badge {
+  background: var(--color-gold);
+  color: var(--color-primary-dark);
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.modal-title-overlay h3 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.modal-body {
+  padding: 24px;
+}
+
+.modal-quick-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  background: var(--color-sand);
+  padding: 14px;
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+}
+
+.q-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.q-label {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+}
+
+.q-stat strong {
+  font-size: 0.88rem;
+  color: var(--color-primary);
+}
+
+.modal-text-content h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.15rem;
+  color: var(--color-primary-dark);
+  margin: 18px 0 8px;
+}
+
+.modal-text-content p {
+  font-size: 0.92rem;
+  color: var(--color-text-main);
+  line-height: 1.65;
+}
+
+.modal-text-content ul {
+  padding-left: 20px;
+  list-style-type: disc;
+  font-size: 0.9rem;
+  color: var(--color-text-main);
+  line-height: 1.6;
+}
+
+.modal-cta-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-sand-muted);
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  margin-top: 24px;
+}
+
+.modal-cta-box span {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+/* Quick Search Modal */
+.search-modal-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 600px;
+  box-shadow: var(--shadow-lg);
+  border: 1.5px solid var(--color-gold);
+  overflow: hidden;
+}
+
+.search-modal-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 24px;
+  border-bottom: 1px solid rgba(27, 77, 62, 0.1);
+  background: var(--color-sand);
+}
+
+.search-modal-header input {
+  flex-grow: 1;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+  color: var(--color-text-main);
+}
+
+.search-modal-header .modal-close {
+  position: static;
+  background: none;
+  color: var(--color-text-muted);
+  font-size: 1.6rem;
+  width: auto;
+  height: auto;
+}
+
+.search-modal-results {
+  max-height: 400px;
+  overflow-y: auto;
+  padding: 20px 24px;
+}
+
+.search-placeholder-msg {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  padding: 30px 0;
+}
+
+.search-result-item {
+  display: block;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  margin-bottom: 8px;
+  background: var(--color-sand);
+  transition: var(--transition);
+}
+
+.search-result-item:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+  transform: translateX(4px);
+}
+
+.search-result-item h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.search-result-item p {
+  font-size: 0.82rem;
+  opacity: 0.85;
+  margin: 0;
+}
+
+/* ==========================================================================
+   SITE FOOTER
+   ========================================================================== */
+.site-footer {
+  background: var(--color-primary-dark);
+  color: var(--color-sand);
+  border-top: 4px solid var(--color-primary);
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-top-motif {
+  width: 100%;
+  height: 30px;
+  background: #0d4722;
+}
+
+.footer-motif-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr;
+  gap: 50px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.footer-brand-col .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+
+  .footer-logo-img {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  object-fit: contain;
+  background: #fff;        /* logo punya latar putih, jadi dibuat kotak putih rapi */
+  border-radius: 12px;
+  padding: 4px;
+}
+
+.f-title {
+  font-family: var(--font-serif-royal);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-gold);
+}
+
+.footer-desc {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.footer-aksara {
+  font-size: 1.15rem;
+  color: var(--color-gold-light);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.footer-links-col h4,
+.footer-heritage-col h4 {
+  font-family: var(--font-serif-royal);
+  font-size: 1.1rem;
+  color: var(--color-gold);
+  margin-bottom: 20px;
+}
+
+.footer-links-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links-col a {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-links-col a:hover {
+  color: var(--color-gold-light);
+  padding-left: 6px;
+}
+
+.quote-footer {
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid var(--color-gold);
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 20px;
+}
+
+.quote-footer p {
+  font-family: var(--font-serif-body);
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--color-sand);
+  margin-bottom: 6px;
+}
+
+.quote-footer small {
+  font-size: 0.75rem;
+  color: var(--color-gold-light);
+}
+
+.footer-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.f-chip {
+  background: rgba(212, 175, 55, 0.15);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: var(--color-gold-light);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 20px 0;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.bottom-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tabik-pun {
+  font-family: var(--font-serif-royal);
+  color: var(--color-gold);
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (BREAKPOINTS)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .hero-section {
+    padding: 100px 0 80px;
+    min-height: 80vh;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .hero-title {
+    font-size: 3.2rem;
+  }
+
+  .hero-scroll-hint {
+    right: 24px;
+    bottom: 24px;
+  }
+
+  .feature-two-col,
+  .seruit-spotlight-box {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 30px;
+  }
+
+  .two-jurai-box {
+    grid-template-columns: 1fr;
+  }
+
+  .jurai-divider {
+    border-top: 1px solid rgba(27, 77, 62, 0.08);
+    border-bottom: 1px solid rgba(27, 77, 62, 0.08);
+    border-left: none;
+    border-right: none;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand-col {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 1200px) {
+  .nav-desktop,
+  .cultural-topbar .aksara-meaning {
+    display: none;
+  }
+
+  .mobile-toggle-btn {
+    display: flex;
+  }
+
+
+  .hero-section {
+    padding: 90px 0 70px;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-scroll-hint {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    bottom: 18px;
+    font-size: 0.68rem;
+  }
+
+  .stats-strip-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .strip-stat-divider {
+    display: none;
+  }
+
+  .aksara-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .timeline-container::after {
+    left: 20px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    padding-left: 50px;
+    padding-right: 10px;
+  }
+
+  .timeline-item.right {
+    left: 0;
+  }
+
+  .timeline-item.left {
+    text-align: left;
+  }
+
+  .timeline-item.left .timeline-dot,
+  .timeline-item.right .timeline-dot {
+    left: 11px;
+  }
+
+  .siger-compare-cards,
+  .senjata-grid-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-brand-col {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2.1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .aksara-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .letter-detail-box {
+    flex-direction: column;
+    text-align: center;
+  }
+}#modal-map-link {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 5;
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #fff;
+  color: #059405;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+#modal-map-link:hover {
+  background: #f1f5f9;
+}
+/* Animasi tombol saat musik menyala */
+.music-btn.playing {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+  animation: pulse-music 1.8s infinite;
+}
+
+@keyframes pulse-music {
+  0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4); }
+  70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+
+/* FIX LAYOUT SAI BUMI RUWA JURAI */
+
+.jurai-section .jurai-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 30px;
+  align-items: start;
+  width: 100%;
+}
+
+.jurai-section .jurai-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: #fffefa;
+  border-radius: 12px;
+}
+
+/* FOTO BERADA DI ATAS */
+.jurai-section .jurai-photo {
+  display: block;
+  width: 100%;
+  height: 460px;
+  overflow: hidden;
+  position: relative;
+}
+
+.jurai-section .jurai-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+/* DEFINISI BERADA DI BAWAH FOTO */
+.jurai-section .jurai-content {
+  display: block;
+  padding: 30px;
+  width: 100%;
+}
+
+.jurai-section .jurai-description {
+  font-size: 14px;
+  line-height: 1.9;
+  text-align: left;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+  .jurai-section .jurai-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .jurai-section .jurai-photo {
+    height: 400px;
+  }
+}
+
+.foto-utama {
+  display: block;
+  width: 100%;
+  max-width: 340px;     /* batas lebar, ubah kalau mau lebih kecil/besar */
+  height: 260px;        /* tinggi tetap */
+  object-fit: cover;
+  border-radius: 14px;
+  margin: 0 auto 14px;  /* di tengah kotak */
+  background: var(--color-sand-muted);
+  transition: opacity .25s ease;
+}
+.foto-utama.ganti { opacity: 0; }
